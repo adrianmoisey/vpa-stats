@@ -1,0 +1,64 @@
+name: VPA metrics
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: vpa-metrics
+
+env:
+  ISSUE_NUMBER: "1"
+  CHARTS_BRANCH: charts
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      # v6.0.3 or later is needed to check out SHA-256 repositories.
+      - uses: actions/checkout@v7
+
+      - name: Generate charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/charts"
+          cd "$RUNNER_TEMP/charts"
+          bash "$GITHUB_WORKSPACE/vpa-monthly-activity.sh"
+
+      # Each run replaces the branch with a single commit so the repository doesn't grow.
+      - name: Publish charts
+        id: publish
+        run: |
+          git switch --orphan "$CHARTS_BRANCH"
+          cp "$RUNNER_TEMP"/charts/*.svg .
+          git add -- *.svg
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update VPA charts $(date -u +%F)"
+          git push --force origin "HEAD:$CHARTS_BRANCH"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      # The commit ID in the query string changes every run, so GitHub's image cache never shows stale charts.
+      - name: Update issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.publish.outputs.sha }}
+        run: |
+          base="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$CHARTS_BRANCH"
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          {
+            echo "## Vertical Pod Autoscaler activity"
+            echo
+            echo "_Updated $(date -u '+%Y-%m-%d %H:%M UTC') by [this workflow run]($run_url)._"
+            for chart in vpa-monthly-activity vpa-backlog vpa-monthly-closed vpa-time-to-merge vpa-monthly-bots; do
+              echo
+              echo "![$chart]($base/$chart.svg?v=$SHA)"
+            done
+          } > "$RUNNER_TEMP/body.md"
+          gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md"
