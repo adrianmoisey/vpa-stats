@@ -7,7 +7,7 @@ set -euo pipefail
 
 repo=kubernetes/autoscaler
 label=area/vertical-pod-autoscaler
-first_month=$(gh api "repos/$repo" --jq '.created_at[0:7]')
+first_month=2017-04  # $(gh api "repos/$repo" --jq '.created_at[0:7]')
 last_month=$(date -u +%Y-%m)
 
 # GitHub's repository issues endpoint also returns pull requests.
