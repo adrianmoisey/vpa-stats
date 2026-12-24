@@ -23,6 +23,12 @@ records=$(gh api --paginate --method GET "repos/$repo/issues" \
     (.pull_request.merged_at | if . then fromdateiso8601 else "" end)
   ] | @tsv')
 
+# Tokens without pull request read access get only issues from this endpoint.
+if ! grep -q $'\tpr\t' <<< "$records"; then
+  echo "error: no pull requests returned; the token needs pull request read access" >&2
+  exit 1
+fi
+
 LC_ALL=C awk -F '\t' -v first="$first_month" -v last="$last_month" -v repo="$repo" -v label="$label" '
 function month_index(month) {
     return substr(month, 1, 4) * 12 + substr(month, 6, 2) - 1

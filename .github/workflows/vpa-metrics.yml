@@ -8,6 +8,8 @@ on:
 permissions:
   contents: write
   issues: write
+  # Without this, the issues API omits pull requests for the workflow token.
+  pull-requests: read
 
 concurrency:
   group: vpa-metrics
