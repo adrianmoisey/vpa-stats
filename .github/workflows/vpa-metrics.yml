@@ -32,6 +32,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/charts"
           cd "$RUNNER_TEMP/charts"
           bash "$GITHUB_WORKSPACE/vpa-monthly-activity.sh"
+          bash "$GITHUB_WORKSPACE/vpa-releases.sh"
 
       # Each run replaces the branch with a single commit so the repository doesn't grow.
       - name: Publish charts
@@ -58,7 +59,7 @@ jobs:
             echo "## Vertical Pod Autoscaler activity"
             echo
             echo "_Updated $(date -u '+%Y-%m-%d %H:%M UTC') by [this workflow run]($run_url)._"
-            for chart in vpa-monthly-activity vpa-backlog vpa-monthly-closed vpa-time-to-merge vpa-monthly-bots; do
+            for chart in vpa-monthly-activity vpa-backlog vpa-monthly-closed vpa-time-to-merge vpa-monthly-bots vpa-releases; do
               echo
               echo "![$chart]($base/$chart.svg?v=$SHA)"
             done
