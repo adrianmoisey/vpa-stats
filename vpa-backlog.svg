@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" role="img" aria-labelledby="title subtitle" font-family="system-ui,sans-serif">
+<rect width="1160" height="460" fill="white"/>
+<text id="title" x="30" y="39" font-size="24" font-weight="bold">kubernetes/autoscaler: VPA open issues and pull requests</text>
+<text id="subtitle" x="30" y="64" font-size="14">Labeled area/vertical-pod-autoscaler &#183; 2017-04 to 2026-12, UTC; latest month is partial &#183; excludes Dependabot, Renovate and k8s-infra-cherrypick-robot</text>
+<text x="30" y="92" font-size="14" fill="#2563eb">Open issues (63 now)</text>
+<text x="220" y="92" font-size="14" fill="#b45309">Open pull requests (62 now)</text>
+<line x1="65" x2="1135" y1="390.00" y2="390.00" stroke="#d1d5db"/>
+<text x="55" y="394.00" text-anchor="end" font-size="12">0</text>
+<line x1="65" x2="1135" y1="336.60" y2="336.60" stroke="#d1d5db"/>
+<text x="55" y="340.60" text-anchor="end" font-size="12">13</text>
+<line x1="65" x2="1135" y1="283.20" y2="283.20" stroke="#d1d5db"/>
+<text x="55" y="287.20" text-anchor="end" font-size="12">26</text>
+<line x1="65" x2="1135" y1="229.80" y2="229.80" stroke="#d1d5db"/>
+<text x="55" y="233.80" text-anchor="end" font-size="12">39</text>
+<line x1="65" x2="1135" y1="176.40" y2="176.40" stroke="#d1d5db"/>
+<text x="55" y="180.40" text-anchor="end" font-size="12">52</text>
+<line x1="65" x2="1135" y1="123.00" y2="123.00" stroke="#d1d5db"/>
+<text x="55" y="127.00" text-anchor="end" font-size="12">65</text>
+<line x1="147.31" x2="147.31" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="257.05" x2="257.05" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="366.79" x2="366.79" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="476.54" x2="476.54" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="586.28" x2="586.28" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="696.03" x2="696.03" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="805.77" x2="805.77" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="915.51" x2="915.51" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="1025.26" x2="1025.26" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<circle cx="69.57" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="78.72" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="87.86" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="97.01" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="106.15" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="115.30" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="124.44" cy="385.89" r="2" fill="#2563eb"/>
+<circle cx="133.59" cy="385.89" r="2" fill="#2563eb"/>
+<circle cx="142.74" cy="385.89" r="2" fill="#2563eb"/>
+<circle cx="151.88" cy="385.89" r="2" fill="#2563eb"/>
+<circle cx="161.03" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="170.17" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="179.32" cy="385.89" r="2" fill="#2563eb"/>
+<circle cx="188.46" cy="385.89" r="2" fill="#2563eb"/>
+<circle cx="197.61" cy="390.00" r="2" fill="#2563eb"/>
+<circle cx="206.75" cy="381.78" r="2" fill="#2563eb"/>
+<circle cx="215.90" cy="365.35" r="2" fill="#2563eb"/>
+<circle cx="225.04" cy="369.46" r="2" fill="#2563eb"/>
+<circle cx="234.19" cy="361.25" r="2" fill="#2563eb"/>
+<circle cx="243.33" cy="357.14" r="2" fill="#2563eb"/>
+<circle cx="252.48" cy="348.92" r="2" fill="#2563eb"/>
+<circle cx="261.62" cy="328.38" r="2" fill="#2563eb"/>
+<circle cx="270.77" cy="357.14" r="2" fill="#2563eb"/>
+<circle cx="279.91" cy="332.49" r="2" fill="#2563eb"/>
+<circle cx="289.06" cy="340.71" r="2" fill="#2563eb"/>
+<circle cx="298.21" cy="340.71" r="2" fill="#2563eb"/>
+<circle cx="307.35" cy="348.92" r="2" fill="#2563eb"/>
+<circle cx="316.50" cy="340.71" r="2" fill="#2563eb"/>
+<circle cx="325.64" cy="344.82" r="2" fill="#2563eb"/>
+<circle cx="334.79" cy="336.60" r="2" fill="#2563eb"/>
+<circle cx="343.93" cy="340.71" r="2" fill="#2563eb"/>
+<circle cx="353.08" cy="320.17" r="2" fill="#2563eb"/>
+<circle cx="362.22" cy="307.85" r="2" fill="#2563eb"/>
+<circle cx="371.37" cy="307.85" r="2" fill="#2563eb"/>
+<circle cx="380.51" cy="320.17" r="2" fill="#2563eb"/>
+<circle cx="389.66" cy="336.60" r="2" fill="#2563eb"/>
+<circle cx="398.80" cy="311.95" r="2" fill="#2563eb"/>
+<circle cx="407.95" cy="316.06" r="2" fill="#2563eb"/>
+<circle cx="417.09" cy="328.38" r="2" fill="#2563eb"/>
+<circle cx="426.24" cy="311.95" r="2" fill="#2563eb"/>
+<circle cx="435.38" cy="303.74" r="2" fill="#2563eb"/>
+<circle cx="444.53" cy="274.98" r="2" fill="#2563eb"/>
+<circle cx="453.68" cy="279.09" r="2" fill="#2563eb"/>
+<circle cx="462.82" cy="279.09" r="2" fill="#2563eb"/>
+<circle cx="471.97" cy="250.34" r="2" fill="#2563eb"/>
+<circle cx="481.11" cy="291.42" r="2" fill="#2563eb"/>
+<circle cx="490.26" cy="299.63" r="2" fill="#2563eb"/>
+<circle cx="499.40" cy="283.20" r="2" fill="#2563eb"/>
+<circle cx="508.55" cy="295.52" r="2" fill="#2563eb"/>
+<circle cx="517.69" cy="295.52" r="2" fill="#2563eb"/>
+<circle cx="526.84" cy="279.09" r="2" fill="#2563eb"/>
+<circle cx="535.98" cy="270.88" r="2" fill="#2563eb"/>
+<circle cx="545.13" cy="270.88" r="2" fill="#2563eb"/>
+<circle cx="554.27" cy="270.88" r="2" fill="#2563eb"/>
+<circle cx="563.42" cy="254.45" r="2" fill="#2563eb"/>
+<circle cx="572.56" cy="295.52" r="2" fill="#2563eb"/>
+<circle cx="581.71" cy="270.88" r="2" fill="#2563eb"/>
+<circle cx="590.85" cy="270.88" r="2" fill="#2563eb"/>
+<circle cx="600.00" cy="262.66" r="2" fill="#2563eb"/>
+<circle cx="609.15" cy="217.48" r="2" fill="#2563eb"/>
+<circle cx="618.29" cy="205.15" r="2" fill="#2563eb"/>
+<circle cx="627.44" cy="188.72" r="2" fill="#2563eb"/>
+<circle cx="636.58" cy="201.05" r="2" fill="#2563eb"/>
+<circle cx="645.73" cy="192.83" r="2" fill="#2563eb"/>
+<circle cx="654.87" cy="213.37" r="2" fill="#2563eb"/>
+<circle cx="664.02" cy="209.26" r="2" fill="#2563eb"/>
+<circle cx="673.16" cy="238.02" r="2" fill="#2563eb"/>
+<circle cx="682.31" cy="246.23" r="2" fill="#2563eb"/>
+<circle cx="691.45" cy="258.55" r="2" fill="#2563eb"/>
+<circle cx="700.60" cy="254.45" r="2" fill="#2563eb"/>
+<circle cx="709.74" cy="258.55" r="2" fill="#2563eb"/>
+<circle cx="718.89" cy="258.55" r="2" fill="#2563eb"/>
+<circle cx="728.03" cy="258.55" r="2" fill="#2563eb"/>
+<circle cx="737.18" cy="270.88" r="2" fill="#2563eb"/>
+<circle cx="746.32" cy="266.77" r="2" fill="#2563eb"/>
+<circle cx="755.47" cy="233.91" r="2" fill="#2563eb"/>
+<circle cx="764.62" cy="205.15" r="2" fill="#2563eb"/>
+<circle cx="773.76" cy="192.83" r="2" fill="#2563eb"/>
+<circle cx="782.91" cy="188.72" r="2" fill="#2563eb"/>
+<circle cx="792.05" cy="201.05" r="2" fill="#2563eb"/>
+<circle cx="801.20" cy="184.62" r="2" fill="#2563eb"/>
+<circle cx="810.34" cy="196.94" r="2" fill="#2563eb"/>
+<circle cx="819.49" cy="196.94" r="2" fill="#2563eb"/>
+<circle cx="828.63" cy="246.23" r="2" fill="#2563eb"/>
+<circle cx="837.78" cy="225.69" r="2" fill="#2563eb"/>
+<circle cx="846.92" cy="213.37" r="2" fill="#2563eb"/>
+<circle cx="856.07" cy="188.72" r="2" fill="#2563eb"/>
+<circle cx="865.21" cy="184.62" r="2" fill="#2563eb"/>
+<circle cx="874.36" cy="176.40" r="2" fill="#2563eb"/>
+<circle cx="883.50" cy="184.62" r="2" fill="#2563eb"/>
+<circle cx="892.65" cy="176.40" r="2" fill="#2563eb"/>
+<circle cx="901.79" cy="188.72" r="2" fill="#2563eb"/>
+<circle cx="910.94" cy="213.37" r="2" fill="#2563eb"/>
+<circle cx="920.09" cy="192.83" r="2" fill="#2563eb"/>
+<circle cx="929.23" cy="196.94" r="2" fill="#2563eb"/>
+<circle cx="938.38" cy="184.62" r="2" fill="#2563eb"/>
+<circle cx="947.52" cy="188.72" r="2" fill="#2563eb"/>
+<circle cx="956.67" cy="213.37" r="2" fill="#2563eb"/>
+<circle cx="965.81" cy="213.37" r="2" fill="#2563eb"/>
+<circle cx="974.96" cy="201.05" r="2" fill="#2563eb"/>
+<circle cx="984.10" cy="201.05" r="2" fill="#2563eb"/>
+<circle cx="993.25" cy="209.26" r="2" fill="#2563eb"/>
+<circle cx="1002.39" cy="213.37" r="2" fill="#2563eb"/>
+<circle cx="1011.54" cy="192.83" r="2" fill="#2563eb"/>
+<circle cx="1020.68" cy="168.18" r="2" fill="#2563eb"/>
+<circle cx="1029.83" cy="168.18" r="2" fill="#2563eb"/>
+<circle cx="1038.97" cy="164.08" r="2" fill="#2563eb"/>
+<circle cx="1048.12" cy="143.54" r="2" fill="#2563eb"/>
+<circle cx="1057.26" cy="151.75" r="2" fill="#2563eb"/>
+<circle cx="1066.41" cy="180.51" r="2" fill="#2563eb"/>
+<circle cx="1075.56" cy="184.62" r="2" fill="#2563eb"/>
+<circle cx="1084.70" cy="159.97" r="2" fill="#2563eb"/>
+<circle cx="1093.85" cy="135.32" r="2" fill="#2563eb"/>
+<circle cx="1102.99" cy="135.32" r="2" fill="#2563eb"/>
+<circle cx="1112.14" cy="135.32" r="2" fill="#2563eb"/>
+<circle cx="1121.28" cy="139.43" r="2" fill="#2563eb"/>
+<circle cx="1130.43" cy="131.22" r="2" fill="#2563eb"/>
+<path d="M69.57 390.00 L78.72 390.00 L87.86 390.00 L97.01 390.00 L106.15 390.00 L115.30 390.00 L124.44 385.89 L133.59 385.89 L142.74 385.89 L151.88 385.89 L161.03 390.00 L170.17 390.00 L179.32 385.89 L188.46 385.89 L197.61 390.00 L206.75 381.78 L215.90 365.35 L225.04 369.46 L234.19 361.25 L243.33 357.14 L252.48 348.92 L261.62 328.38 L270.77 357.14 L279.91 332.49 L289.06 340.71 L298.21 340.71 L307.35 348.92 L316.50 340.71 L325.64 344.82 L334.79 336.60 L343.93 340.71 L353.08 320.17 L362.22 307.85 L371.37 307.85 L380.51 320.17 L389.66 336.60 L398.80 311.95 L407.95 316.06 L417.09 328.38 L426.24 311.95 L435.38 303.74 L444.53 274.98 L453.68 279.09 L462.82 279.09 L471.97 250.34 L481.11 291.42 L490.26 299.63 L499.40 283.20 L508.55 295.52 L517.69 295.52 L526.84 279.09 L535.98 270.88 L545.13 270.88 L554.27 270.88 L563.42 254.45 L572.56 295.52 L581.71 270.88 L590.85 270.88 L600.00 262.66 L609.15 217.48 L618.29 205.15 L627.44 188.72 L636.58 201.05 L645.73 192.83 L654.87 213.37 L664.02 209.26 L673.16 238.02 L682.31 246.23 L691.45 258.55 L700.60 254.45 L709.74 258.55 L718.89 258.55 L728.03 258.55 L737.18 270.88 L746.32 266.77 L755.47 233.91 L764.62 205.15 L773.76 192.83 L782.91 188.72 L792.05 201.05 L801.20 184.62 L810.34 196.94 L819.49 196.94 L828.63 246.23 L837.78 225.69 L846.92 213.37 L856.07 188.72 L865.21 184.62 L874.36 176.40 L883.50 184.62 L892.65 176.40 L901.79 188.72 L910.94 213.37 L920.09 192.83 L929.23 196.94 L938.38 184.62 L947.52 188.72 L956.67 213.37 L965.81 213.37 L974.96 201.05 L984.10 201.05 L993.25 209.26 L1002.39 213.37 L1011.54 192.83 L1020.68 168.18 L1029.83 168.18 L1038.97 164.08 L1048.12 143.54 L1057.26 151.75 L1066.41 180.51 L1075.56 184.62 L1084.70 159.97 L1093.85 135.32 L1102.99 135.32 L1112.14 135.32 L1121.28 139.43 L1130.43 131.22 " fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="69.57" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="78.72" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="87.86" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="97.01" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="106.15" cy="381.78" r="2" fill="#b45309"/>
+<circle cx="115.30" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="124.44" cy="381.78" r="2" fill="#b45309"/>
+<circle cx="133.59" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="142.74" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="151.88" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="161.03" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="170.17" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="179.32" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="188.46" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="197.61" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="206.75" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="215.90" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="225.04" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="234.19" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="243.33" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="252.48" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="261.62" cy="381.78" r="2" fill="#b45309"/>
+<circle cx="270.77" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="279.91" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="289.06" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="298.21" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="307.35" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="316.50" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="325.64" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="334.79" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="343.93" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="353.08" cy="369.46" r="2" fill="#b45309"/>
+<circle cx="362.22" cy="369.46" r="2" fill="#b45309"/>
+<circle cx="371.37" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="380.51" cy="381.78" r="2" fill="#b45309"/>
+<circle cx="389.66" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="398.80" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="407.95" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="417.09" cy="390.00" r="2" fill="#b45309"/>
+<circle cx="426.24" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="435.38" cy="381.78" r="2" fill="#b45309"/>
+<circle cx="444.53" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="453.68" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="462.82" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="471.97" cy="381.78" r="2" fill="#b45309"/>
+<circle cx="481.11" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="490.26" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="499.40" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="508.55" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="517.69" cy="369.46" r="2" fill="#b45309"/>
+<circle cx="526.84" cy="365.35" r="2" fill="#b45309"/>
+<circle cx="535.98" cy="361.25" r="2" fill="#b45309"/>
+<circle cx="545.13" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="554.27" cy="361.25" r="2" fill="#b45309"/>
+<circle cx="563.42" cy="361.25" r="2" fill="#b45309"/>
+<circle cx="572.56" cy="373.57" r="2" fill="#b45309"/>
+<circle cx="581.71" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="590.85" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="600.00" cy="385.89" r="2" fill="#b45309"/>
+<circle cx="609.15" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="618.29" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="627.44" cy="357.14" r="2" fill="#b45309"/>
+<circle cx="636.58" cy="357.14" r="2" fill="#b45309"/>
+<circle cx="645.73" cy="340.71" r="2" fill="#b45309"/>
+<circle cx="654.87" cy="357.14" r="2" fill="#b45309"/>
+<circle cx="664.02" cy="344.82" r="2" fill="#b45309"/>
+<circle cx="673.16" cy="344.82" r="2" fill="#b45309"/>
+<circle cx="682.31" cy="353.03" r="2" fill="#b45309"/>
+<circle cx="691.45" cy="357.14" r="2" fill="#b45309"/>
+<circle cx="700.60" cy="369.46" r="2" fill="#b45309"/>
+<circle cx="709.74" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="718.89" cy="377.68" r="2" fill="#b45309"/>
+<circle cx="728.03" cy="353.03" r="2" fill="#b45309"/>
+<circle cx="737.18" cy="353.03" r="2" fill="#b45309"/>
+<circle cx="746.32" cy="344.82" r="2" fill="#b45309"/>
+<circle cx="755.47" cy="353.03" r="2" fill="#b45309"/>
+<circle cx="764.62" cy="353.03" r="2" fill="#b45309"/>
+<circle cx="773.76" cy="332.49" r="2" fill="#b45309"/>
+<circle cx="782.91" cy="353.03" r="2" fill="#b45309"/>
+<circle cx="792.05" cy="361.25" r="2" fill="#b45309"/>
+<circle cx="801.20" cy="357.14" r="2" fill="#b45309"/>
+<circle cx="810.34" cy="336.60" r="2" fill="#b45309"/>
+<circle cx="819.49" cy="344.82" r="2" fill="#b45309"/>
+<circle cx="828.63" cy="336.60" r="2" fill="#b45309"/>
+<circle cx="837.78" cy="332.49" r="2" fill="#b45309"/>
+<circle cx="846.92" cy="328.38" r="2" fill="#b45309"/>
+<circle cx="856.07" cy="316.06" r="2" fill="#b45309"/>
+<circle cx="865.21" cy="320.17" r="2" fill="#b45309"/>
+<circle cx="874.36" cy="311.95" r="2" fill="#b45309"/>
+<circle cx="883.50" cy="324.28" r="2" fill="#b45309"/>
+<circle cx="892.65" cy="324.28" r="2" fill="#b45309"/>
+<circle cx="901.79" cy="307.85" r="2" fill="#b45309"/>
+<circle cx="910.94" cy="295.52" r="2" fill="#b45309"/>
+<circle cx="920.09" cy="316.06" r="2" fill="#b45309"/>
+<circle cx="929.23" cy="336.60" r="2" fill="#b45309"/>
+<circle cx="938.38" cy="311.95" r="2" fill="#b45309"/>
+<circle cx="947.52" cy="295.52" r="2" fill="#b45309"/>
+<circle cx="956.67" cy="316.06" r="2" fill="#b45309"/>
+<circle cx="965.81" cy="307.85" r="2" fill="#b45309"/>
+<circle cx="974.96" cy="320.17" r="2" fill="#b45309"/>
+<circle cx="984.10" cy="320.17" r="2" fill="#b45309"/>
+<circle cx="993.25" cy="316.06" r="2" fill="#b45309"/>
+<circle cx="1002.39" cy="287.31" r="2" fill="#b45309"/>
+<circle cx="1011.54" cy="295.52" r="2" fill="#b45309"/>
+<circle cx="1020.68" cy="274.98" r="2" fill="#b45309"/>
+<circle cx="1029.83" cy="274.98" r="2" fill="#b45309"/>
+<circle cx="1038.97" cy="283.20" r="2" fill="#b45309"/>
+<circle cx="1048.12" cy="270.88" r="2" fill="#b45309"/>
+<circle cx="1057.26" cy="258.55" r="2" fill="#b45309"/>
+<circle cx="1066.41" cy="274.98" r="2" fill="#b45309"/>
+<circle cx="1075.56" cy="270.88" r="2" fill="#b45309"/>
+<circle cx="1084.70" cy="258.55" r="2" fill="#b45309"/>
+<circle cx="1093.85" cy="201.05" r="2" fill="#b45309"/>
+<circle cx="1102.99" cy="192.83" r="2" fill="#b45309"/>
+<circle cx="1112.14" cy="188.72" r="2" fill="#b45309"/>
+<circle cx="1121.28" cy="155.86" r="2" fill="#b45309"/>
+<circle cx="1130.43" cy="135.32" r="2" fill="#b45309"/>
+<path d="M69.57 390.00 L78.72 385.89 L87.86 373.57 L97.01 377.68 L106.15 381.78 L115.30 377.68 L124.44 381.78 L133.59 385.89 L142.74 385.89 L151.88 390.00 L161.03 390.00 L170.17 390.00 L179.32 390.00 L188.46 390.00 L197.61 390.00 L206.75 390.00 L215.90 385.89 L225.04 377.68 L234.19 385.89 L243.33 373.57 L252.48 377.68 L261.62 381.78 L270.77 390.00 L279.91 385.89 L289.06 377.68 L298.21 385.89 L307.35 385.89 L316.50 385.89 L325.64 385.89 L334.79 373.57 L343.93 377.68 L353.08 369.46 L362.22 369.46 L371.37 377.68 L380.51 381.78 L389.66 377.68 L398.80 377.68 L407.95 385.89 L417.09 390.00 L426.24 385.89 L435.38 381.78 L444.53 377.68 L453.68 373.57 L462.82 373.57 L471.97 381.78 L481.11 377.68 L490.26 377.68 L499.40 373.57 L508.55 373.57 L517.69 369.46 L526.84 365.35 L535.98 361.25 L545.13 373.57 L554.27 361.25 L563.42 361.25 L572.56 373.57 L581.71 377.68 L590.85 377.68 L600.00 385.89 L609.15 377.68 L618.29 377.68 L627.44 357.14 L636.58 357.14 L645.73 340.71 L654.87 357.14 L664.02 344.82 L673.16 344.82 L682.31 353.03 L691.45 357.14 L700.60 369.46 L709.74 377.68 L718.89 377.68 L728.03 353.03 L737.18 353.03 L746.32 344.82 L755.47 353.03 L764.62 353.03 L773.76 332.49 L782.91 353.03 L792.05 361.25 L801.20 357.14 L810.34 336.60 L819.49 344.82 L828.63 336.60 L837.78 332.49 L846.92 328.38 L856.07 316.06 L865.21 320.17 L874.36 311.95 L883.50 324.28 L892.65 324.28 L901.79 307.85 L910.94 295.52 L920.09 316.06 L929.23 336.60 L938.38 311.95 L947.52 295.52 L956.67 316.06 L965.81 307.85 L974.96 320.17 L984.10 320.17 L993.25 316.06 L1002.39 287.31 L1011.54 295.52 L1020.68 274.98 L1029.83 274.98 L1038.97 283.20 L1048.12 270.88 L1057.26 258.55 L1066.41 274.98 L1075.56 270.88 L1084.70 258.55 L1093.85 201.05 L1102.99 192.83 L1112.14 188.72 L1121.28 155.86 L1130.43 135.32 " fill="none" stroke="#b45309" stroke-width="2"/>
+<g><title>2017-04 (end of month): 0 open issues, 0 open pull requests</title><rect x="65.00" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-05 (end of month): 0 open issues, 1 open pull requests</title><rect x="74.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-06 (end of month): 0 open issues, 4 open pull requests</title><rect x="83.29" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-07 (end of month): 0 open issues, 3 open pull requests</title><rect x="92.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-08 (end of month): 0 open issues, 2 open pull requests</title><rect x="101.58" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-09 (end of month): 0 open issues, 3 open pull requests</title><rect x="110.73" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-10 (end of month): 1 open issues, 2 open pull requests</title><rect x="119.87" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-11 (end of month): 1 open issues, 1 open pull requests</title><rect x="129.02" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-12 (end of month): 1 open issues, 1 open pull requests</title><rect x="138.16" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-01 (end of month): 1 open issues, 0 open pull requests</title><rect x="147.31" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-02 (end of month): 0 open issues, 0 open pull requests</title><rect x="156.45" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-03 (end of month): 0 open issues, 0 open pull requests</title><rect x="165.60" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-04 (end of month): 1 open issues, 0 open pull requests</title><rect x="174.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-05 (end of month): 1 open issues, 0 open pull requests</title><rect x="183.89" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-06 (end of month): 0 open issues, 0 open pull requests</title><rect x="193.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-07 (end of month): 2 open issues, 0 open pull requests</title><rect x="202.18" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-08 (end of month): 6 open issues, 1 open pull requests</title><rect x="211.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-09 (end of month): 5 open issues, 3 open pull requests</title><rect x="220.47" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-10 (end of month): 7 open issues, 1 open pull requests</title><rect x="229.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-11 (end of month): 8 open issues, 4 open pull requests</title><rect x="238.76" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-12 (end of month): 10 open issues, 3 open pull requests</title><rect x="247.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-01 (end of month): 15 open issues, 2 open pull requests</title><rect x="257.05" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-02 (end of month): 8 open issues, 0 open pull requests</title><rect x="266.20" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-03 (end of month): 14 open issues, 1 open pull requests</title><rect x="275.34" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-04 (end of month): 12 open issues, 3 open pull requests</title><rect x="284.49" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-05 (end of month): 12 open issues, 1 open pull requests</title><rect x="293.63" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-06 (end of month): 10 open issues, 1 open pull requests</title><rect x="302.78" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-07 (end of month): 12 open issues, 1 open pull requests</title><rect x="311.92" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-08 (end of month): 11 open issues, 1 open pull requests</title><rect x="321.07" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-09 (end of month): 13 open issues, 4 open pull requests</title><rect x="330.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-10 (end of month): 12 open issues, 3 open pull requests</title><rect x="339.36" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-11 (end of month): 17 open issues, 5 open pull requests</title><rect x="348.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-12 (end of month): 20 open issues, 5 open pull requests</title><rect x="357.65" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-01 (end of month): 20 open issues, 3 open pull requests</title><rect x="366.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-02 (end of month): 17 open issues, 2 open pull requests</title><rect x="375.94" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-03 (end of month): 13 open issues, 3 open pull requests</title><rect x="385.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-04 (end of month): 19 open issues, 3 open pull requests</title><rect x="394.23" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-05 (end of month): 18 open issues, 1 open pull requests</title><rect x="403.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-06 (end of month): 15 open issues, 0 open pull requests</title><rect x="412.52" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-07 (end of month): 19 open issues, 1 open pull requests</title><rect x="421.67" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-08 (end of month): 21 open issues, 2 open pull requests</title><rect x="430.81" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-09 (end of month): 28 open issues, 3 open pull requests</title><rect x="439.96" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-10 (end of month): 27 open issues, 4 open pull requests</title><rect x="449.10" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-11 (end of month): 27 open issues, 4 open pull requests</title><rect x="458.25" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-12 (end of month): 34 open issues, 2 open pull requests</title><rect x="467.39" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-01 (end of month): 24 open issues, 3 open pull requests</title><rect x="476.54" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-02 (end of month): 22 open issues, 3 open pull requests</title><rect x="485.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-03 (end of month): 26 open issues, 4 open pull requests</title><rect x="494.83" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-04 (end of month): 23 open issues, 4 open pull requests</title><rect x="503.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-05 (end of month): 23 open issues, 5 open pull requests</title><rect x="513.12" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-06 (end of month): 27 open issues, 6 open pull requests</title><rect x="522.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-07 (end of month): 29 open issues, 7 open pull requests</title><rect x="531.41" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-08 (end of month): 29 open issues, 4 open pull requests</title><rect x="540.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-09 (end of month): 29 open issues, 7 open pull requests</title><rect x="549.70" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-10 (end of month): 33 open issues, 7 open pull requests</title><rect x="558.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-11 (end of month): 23 open issues, 4 open pull requests</title><rect x="567.99" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-12 (end of month): 29 open issues, 3 open pull requests</title><rect x="577.14" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-01 (end of month): 29 open issues, 3 open pull requests</title><rect x="586.28" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-02 (end of month): 31 open issues, 1 open pull requests</title><rect x="595.43" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-03 (end of month): 42 open issues, 3 open pull requests</title><rect x="604.57" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-04 (end of month): 45 open issues, 3 open pull requests</title><rect x="613.72" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-05 (end of month): 49 open issues, 8 open pull requests</title><rect x="622.86" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-06 (end of month): 46 open issues, 8 open pull requests</title><rect x="632.01" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-07 (end of month): 48 open issues, 12 open pull requests</title><rect x="641.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-08 (end of month): 43 open issues, 8 open pull requests</title><rect x="650.30" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-09 (end of month): 44 open issues, 11 open pull requests</title><rect x="659.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-10 (end of month): 37 open issues, 11 open pull requests</title><rect x="668.59" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-11 (end of month): 35 open issues, 9 open pull requests</title><rect x="677.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-12 (end of month): 32 open issues, 8 open pull requests</title><rect x="686.88" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-01 (end of month): 33 open issues, 5 open pull requests</title><rect x="696.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-02 (end of month): 32 open issues, 3 open pull requests</title><rect x="705.17" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-03 (end of month): 32 open issues, 3 open pull requests</title><rect x="714.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-04 (end of month): 32 open issues, 9 open pull requests</title><rect x="723.46" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-05 (end of month): 29 open issues, 9 open pull requests</title><rect x="732.61" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-06 (end of month): 30 open issues, 11 open pull requests</title><rect x="741.75" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-07 (end of month): 38 open issues, 9 open pull requests</title><rect x="750.90" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-08 (end of month): 45 open issues, 9 open pull requests</title><rect x="760.04" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-09 (end of month): 48 open issues, 14 open pull requests</title><rect x="769.19" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-10 (end of month): 49 open issues, 9 open pull requests</title><rect x="778.33" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-11 (end of month): 46 open issues, 7 open pull requests</title><rect x="787.48" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-12 (end of month): 50 open issues, 8 open pull requests</title><rect x="796.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-01 (end of month): 47 open issues, 13 open pull requests</title><rect x="805.77" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-02 (end of month): 47 open issues, 11 open pull requests</title><rect x="814.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-03 (end of month): 35 open issues, 13 open pull requests</title><rect x="824.06" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-04 (end of month): 40 open issues, 14 open pull requests</title><rect x="833.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-05 (end of month): 43 open issues, 15 open pull requests</title><rect x="842.35" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-06 (end of month): 49 open issues, 18 open pull requests</title><rect x="851.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-07 (end of month): 50 open issues, 17 open pull requests</title><rect x="860.64" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-08 (end of month): 52 open issues, 19 open pull requests</title><rect x="869.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-09 (end of month): 50 open issues, 16 open pull requests</title><rect x="878.93" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-10 (end of month): 52 open issues, 16 open pull requests</title><rect x="888.08" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-11 (end of month): 49 open issues, 20 open pull requests</title><rect x="897.22" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-12 (end of month): 43 open issues, 23 open pull requests</title><rect x="906.37" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-01 (end of month): 48 open issues, 18 open pull requests</title><rect x="915.51" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-02 (end of month): 47 open issues, 13 open pull requests</title><rect x="924.66" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-03 (end of month): 50 open issues, 19 open pull requests</title><rect x="933.80" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-04 (end of month): 49 open issues, 23 open pull requests</title><rect x="942.95" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-05 (end of month): 43 open issues, 18 open pull requests</title><rect x="952.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-06 (end of month): 43 open issues, 20 open pull requests</title><rect x="961.24" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-07 (end of month): 46 open issues, 17 open pull requests</title><rect x="970.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-08 (end of month): 46 open issues, 17 open pull requests</title><rect x="979.53" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-09 (end of month): 44 open issues, 18 open pull requests</title><rect x="988.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-10 (end of month): 43 open issues, 25 open pull requests</title><rect x="997.82" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-11 (end of month): 48 open issues, 23 open pull requests</title><rect x="1006.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-12 (end of month): 54 open issues, 28 open pull requests</title><rect x="1016.11" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-01 (end of month): 54 open issues, 28 open pull requests</title><rect x="1025.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-02 (end of month): 55 open issues, 26 open pull requests</title><rect x="1034.40" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-03 (end of month): 60 open issues, 29 open pull requests</title><rect x="1043.55" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-04 (end of month): 58 open issues, 32 open pull requests</title><rect x="1052.69" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-05 (end of month): 51 open issues, 28 open pull requests</title><rect x="1061.84" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-06 (end of month): 50 open issues, 29 open pull requests</title><rect x="1070.98" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-07 (end of month): 56 open issues, 32 open pull requests</title><rect x="1080.13" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-08 (end of month): 62 open issues, 46 open pull requests</title><rect x="1089.27" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-09 (end of month): 62 open issues, 48 open pull requests</title><rect x="1098.42" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-10 (end of month): 62 open issues, 49 open pull requests</title><rect x="1107.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-11 (end of month): 61 open issues, 57 open pull requests</title><rect x="1116.71" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-12 (now): 63 open issues, 62 open pull requests</title><rect x="1125.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<text x="65.00" y="412" font-size="12">2017</text>
+<text x="147.31" y="412" font-size="12">2018</text>
+<text x="257.05" y="412" font-size="12">2019</text>
+<text x="366.79" y="412" font-size="12">2020</text>
+<text x="476.54" y="412" font-size="12">2021</text>
+<text x="586.28" y="412" font-size="12">2022</text>
+<text x="696.03" y="412" font-size="12">2023</text>
+<text x="805.77" y="412" font-size="12">2024</text>
+<text x="915.51" y="412" font-size="12">2025</text>
+<text x="1025.26" y="412" font-size="12">2026</text>
+<text x="600" y="443" text-anchor="middle" font-size="13">End of month (UTC)</text>
+</svg>

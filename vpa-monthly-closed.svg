@@ -1,0 +1,625 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" role="img" aria-labelledby="title subtitle" font-family="system-ui,sans-serif">
+<rect width="1160" height="460" fill="white"/>
+<text id="title" x="30" y="39" font-size="24" font-weight="bold">kubernetes/autoscaler: VPA issues and pull requests closed per month</text>
+<text id="subtitle" x="30" y="64" font-size="14">Labeled area/vertical-pod-autoscaler &#183; 2017-04 to 2026-12, UTC; latest month is partial &#183; excludes Dependabot, Renovate and k8s-infra-cherrypick-robot</text>
+<text x="30" y="92" font-size="14" fill="#2563eb">Issues closed (590 total)</text>
+<text x="260" y="92" font-size="14" fill="#15803d">Pull requests merged (923 total)</text>
+<text x="546" y="92" font-size="14" fill="#dc2626">Pull requests closed without merging (249 total)</text>
+<line x1="65" x2="1135" y1="390.00" y2="390.00" stroke="#d1d5db"/>
+<text x="55" y="394.00" text-anchor="end" font-size="12">0</text>
+<line x1="65" x2="1135" y1="336.60" y2="336.60" stroke="#d1d5db"/>
+<text x="55" y="340.60" text-anchor="end" font-size="12">10</text>
+<line x1="65" x2="1135" y1="283.20" y2="283.20" stroke="#d1d5db"/>
+<text x="55" y="287.20" text-anchor="end" font-size="12">20</text>
+<line x1="65" x2="1135" y1="229.80" y2="229.80" stroke="#d1d5db"/>
+<text x="55" y="233.80" text-anchor="end" font-size="12">30</text>
+<line x1="65" x2="1135" y1="176.40" y2="176.40" stroke="#d1d5db"/>
+<text x="55" y="180.40" text-anchor="end" font-size="12">40</text>
+<line x1="65" x2="1135" y1="123.00" y2="123.00" stroke="#d1d5db"/>
+<text x="55" y="127.00" text-anchor="end" font-size="12">50</text>
+<line x1="147.31" x2="147.31" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="257.05" x2="257.05" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="366.79" x2="366.79" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="476.54" x2="476.54" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="586.28" x2="586.28" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="696.03" x2="696.03" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="805.77" x2="805.77" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="915.51" x2="915.51" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="1025.26" x2="1025.26" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<g><title>2017-04: 0 issues closed, 2 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="66.10" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="68.41" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="70.73" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="65.00" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-05: 0 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="75.24" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="77.56" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="79.88" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="74.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-06: 0 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="84.39" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="86.70" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="89.02" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="83.29" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-07: 0 issues closed, 3 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="93.53" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="95.85" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="98.17" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="92.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-08: 0 issues closed, 2 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="102.68" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="105.00" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="107.31" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="101.58" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-09: 0 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="111.82" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="114.14" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="116.46" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="110.73" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-10: 0 issues closed, 2 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="120.97" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="123.29" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="125.60" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="119.87" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-11: 0 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="130.11" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="132.43" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="134.75" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="129.02" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-12: 0 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="139.26" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="141.58" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="143.89" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="138.16" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-01: 1 issues closed, 8 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="148.41" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="150.72" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="153.04" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="147.31" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-02: 1 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="157.55" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="159.87" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="162.18" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="156.45" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-03: 0 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="166.70" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="169.01" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="171.33" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="165.60" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-04: 0 issues closed, 3 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="175.84" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="178.16" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="180.47" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="174.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-05: 0 issues closed, 2 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="184.99" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="187.30" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="189.62" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="183.89" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-06: 1 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="194.13" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="196.45" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="198.77" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="193.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-07: 0 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="203.28" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="205.59" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="207.91" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="202.18" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-08: 1 issues closed, 7 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="212.42" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="214.74" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="217.06" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="211.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-09: 2 issues closed, 5 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="221.57" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="223.88" y="363.30" width="2.32" height="26.70" fill="#15803d"/>
+<rect x="226.20" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="220.47" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-10: 0 issues closed, 2 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="230.71" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="233.03" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="235.35" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="229.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-11: 2 issues closed, 2 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="239.86" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="242.17" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="244.49" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="238.76" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-12: 1 issues closed, 4 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="249.00" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="251.32" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="253.64" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="247.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-01: 6 issues closed, 7 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="258.15" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="260.47" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="262.78" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="257.05" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-02: 9 issues closed, 5 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="267.29" y="341.94" width="2.32" height="48.06" fill="#2563eb"/>
+<rect x="269.61" y="363.30" width="2.32" height="26.70" fill="#15803d"/>
+<rect x="271.93" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="266.20" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-03: 3 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="276.44" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="278.76" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="281.07" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="275.34" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-04: 4 issues closed, 19 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="285.58" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="287.90" y="288.54" width="2.32" height="101.46" fill="#15803d"/>
+<rect x="290.22" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="284.49" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-05: 3 issues closed, 4 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="294.73" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="297.05" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="299.36" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="293.63" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-06: 2 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="303.88" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="306.19" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="308.51" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="302.78" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-07: 4 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="313.02" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="315.34" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="317.65" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="311.92" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-08: 2 issues closed, 8 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="322.17" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="324.48" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="326.80" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="321.07" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-09: 1 issues closed, 14 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="331.31" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="333.63" y="315.24" width="2.32" height="74.76" fill="#15803d"/>
+<rect x="335.94" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="330.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-10: 4 issues closed, 1 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="340.46" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="342.77" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="345.09" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="339.36" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-11: 1 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="349.60" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="351.92" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="354.24" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="348.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-12: 1 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="358.75" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="361.06" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="363.38" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="357.65" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-01: 9 issues closed, 3 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="367.89" y="341.94" width="2.32" height="48.06" fill="#2563eb"/>
+<rect x="370.21" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="372.53" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="366.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-02: 7 issues closed, 0 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="377.04" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="379.35" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="381.67" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="375.94" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-03: 7 issues closed, 3 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="386.18" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="388.50" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="390.82" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="385.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-04: 3 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="395.33" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="397.65" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="399.96" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="394.23" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-05: 3 issues closed, 4 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="404.47" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="406.79" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="409.11" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="403.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-06: 5 issues closed, 0 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="413.62" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="415.94" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="418.25" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="412.52" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-07: 3 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="422.76" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="425.08" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="427.40" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="421.67" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-08: 6 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="431.91" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="434.23" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="436.54" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="430.81" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-09: 0 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="441.05" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="443.37" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="445.69" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="439.96" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-10: 5 issues closed, 4 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="450.20" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="452.52" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="454.83" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="449.10" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-11: 5 issues closed, 0 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="459.35" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="461.66" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="463.98" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="458.25" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-12: 1 issues closed, 1 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="468.49" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="470.81" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="473.12" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="467.39" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-01: 12 issues closed, 0 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="477.64" y="325.92" width="2.32" height="64.08" fill="#2563eb"/>
+<rect x="479.95" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="482.27" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="476.54" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-02: 4 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="486.78" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="489.10" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="491.41" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="485.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-03: 2 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="495.93" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="498.24" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="500.56" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="494.83" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-04: 5 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="505.07" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="507.39" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="509.71" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="503.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-05: 2 issues closed, 0 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="514.22" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="516.53" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="518.85" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="513.12" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-06: 2 issues closed, 0 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="523.36" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="525.68" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="528.00" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="522.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-07: 1 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="532.51" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="534.82" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="537.14" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="531.41" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-08: 3 issues closed, 2 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="541.65" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="543.97" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="546.29" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="540.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-09: 1 issues closed, 4 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="550.80" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="553.12" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="555.43" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="549.70" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-10: 0 issues closed, 2 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="559.94" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="562.26" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="564.58" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="558.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-11: 13 issues closed, 3 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="569.09" y="320.58" width="2.32" height="69.42" fill="#2563eb"/>
+<rect x="571.41" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="573.72" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="567.99" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-12: 3 issues closed, 7 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="578.23" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="580.55" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="582.87" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="577.14" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-01: 3 issues closed, 3 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="587.38" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="589.70" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="592.01" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="586.28" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-02: 2 issues closed, 6 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="596.52" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="598.84" y="357.96" width="2.32" height="32.04" fill="#15803d"/>
+<rect x="601.16" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="595.43" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-03: 1 issues closed, 2 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="605.67" y="384.66" width="2.32" height="5.34" fill="#2563eb"/>
+<rect x="607.99" y="379.32" width="2.32" height="10.68" fill="#15803d"/>
+<rect x="610.30" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="604.57" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-04: 6 issues closed, 3 pull requests merged, 3 pull requests closed without merging</title>
+<rect x="614.82" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="617.13" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="619.45" y="373.98" width="2.32" height="16.02" fill="#dc2626"/>
+<rect x="613.72" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-05: 8 issues closed, 4 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="623.96" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="626.28" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="628.59" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="622.86" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-06: 8 issues closed, 4 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="633.11" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="635.42" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="637.74" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="632.01" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-07: 5 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="642.25" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="644.57" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="646.88" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="641.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-08: 7 issues closed, 8 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="651.40" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="653.71" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="656.03" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="650.30" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-09: 6 issues closed, 8 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="660.54" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="662.86" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="665.18" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="659.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-10: 11 issues closed, 5 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="669.69" y="331.26" width="2.32" height="58.74" fill="#2563eb"/>
+<rect x="672.00" y="363.30" width="2.32" height="26.70" fill="#15803d"/>
+<rect x="674.32" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="668.59" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-11: 8 issues closed, 6 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="678.83" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="681.15" y="357.96" width="2.32" height="32.04" fill="#15803d"/>
+<rect x="683.47" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="677.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-12: 6 issues closed, 3 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="687.98" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="690.29" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="692.61" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="686.88" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-01: 7 issues closed, 5 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="697.12" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="699.44" y="363.30" width="2.32" height="26.70" fill="#15803d"/>
+<rect x="701.76" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="696.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-02: 10 issues closed, 9 pull requests merged, 9 pull requests closed without merging</title>
+<rect x="706.27" y="336.60" width="2.32" height="53.40" fill="#2563eb"/>
+<rect x="708.59" y="341.94" width="2.32" height="48.06" fill="#15803d"/>
+<rect x="710.90" y="341.94" width="2.32" height="48.06" fill="#dc2626"/>
+<rect x="705.17" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-03: 4 issues closed, 7 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="715.41" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="717.73" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="720.05" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="714.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-04: 4 issues closed, 0 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="724.56" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="726.88" y="390.00" width="2.32" height="0.00" fill="#15803d"/>
+<rect x="729.19" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="723.46" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-05: 6 issues closed, 7 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="733.70" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="736.02" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="738.34" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="732.61" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-06: 5 issues closed, 19 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="742.85" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="745.17" y="288.54" width="2.32" height="101.46" fill="#15803d"/>
+<rect x="747.48" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="741.75" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-07: 4 issues closed, 5 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="751.99" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="754.31" y="363.30" width="2.32" height="26.70" fill="#15803d"/>
+<rect x="756.63" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="750.90" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-08: 3 issues closed, 7 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="761.14" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="763.46" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="765.77" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="760.04" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-09: 5 issues closed, 7 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="770.29" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="772.60" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="774.92" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="769.19" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-10: 2 issues closed, 7 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="779.43" y="379.32" width="2.32" height="10.68" fill="#2563eb"/>
+<rect x="781.75" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="784.06" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="778.33" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-11: 3 issues closed, 6 pull requests merged, 3 pull requests closed without merging</title>
+<rect x="788.58" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="790.89" y="357.96" width="2.32" height="32.04" fill="#15803d"/>
+<rect x="793.21" y="373.98" width="2.32" height="16.02" fill="#dc2626"/>
+<rect x="787.48" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-12: 0 issues closed, 3 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="797.72" y="390.00" width="2.32" height="0.00" fill="#2563eb"/>
+<rect x="800.04" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="802.35" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="796.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-01: 5 issues closed, 1 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="806.87" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="809.18" y="384.66" width="2.32" height="5.34" fill="#15803d"/>
+<rect x="811.50" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="805.77" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-02: 4 issues closed, 4 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="816.01" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="818.33" y="368.64" width="2.32" height="21.36" fill="#15803d"/>
+<rect x="820.65" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="814.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-03: 15 issues closed, 3 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="825.16" y="309.90" width="2.32" height="80.10" fill="#2563eb"/>
+<rect x="827.47" y="373.98" width="2.32" height="16.02" fill="#15803d"/>
+<rect x="829.79" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="824.06" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-04: 5 issues closed, 8 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="834.30" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="836.62" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="838.94" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="833.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-05: 3 issues closed, 7 pull requests merged, 5 pull requests closed without merging</title>
+<rect x="843.45" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="845.76" y="352.62" width="2.32" height="37.38" fill="#15803d"/>
+<rect x="848.08" y="363.30" width="2.32" height="26.70" fill="#dc2626"/>
+<rect x="842.35" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-06: 3 issues closed, 9 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="852.59" y="373.98" width="2.32" height="16.02" fill="#2563eb"/>
+<rect x="854.91" y="341.94" width="2.32" height="48.06" fill="#15803d"/>
+<rect x="857.23" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="851.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-07: 8 issues closed, 6 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="861.74" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="864.06" y="357.96" width="2.32" height="32.04" fill="#15803d"/>
+<rect x="866.37" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="860.64" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-08: 7 issues closed, 14 pull requests merged, 4 pull requests closed without merging</title>
+<rect x="870.88" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="873.20" y="315.24" width="2.32" height="74.76" fill="#15803d"/>
+<rect x="875.52" y="368.64" width="2.32" height="21.36" fill="#dc2626"/>
+<rect x="869.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-09: 9 issues closed, 8 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="880.03" y="341.94" width="2.32" height="48.06" fill="#2563eb"/>
+<rect x="882.35" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="884.66" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="878.93" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-10: 8 issues closed, 8 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="889.17" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="891.49" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="893.81" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="888.08" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-11: 14 issues closed, 18 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="898.32" y="315.24" width="2.32" height="74.76" fill="#2563eb"/>
+<rect x="900.64" y="293.88" width="2.32" height="96.12" fill="#15803d"/>
+<rect x="902.95" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="897.22" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-12: 13 issues closed, 31 pull requests merged, 5 pull requests closed without merging</title>
+<rect x="907.46" y="320.58" width="2.32" height="69.42" fill="#2563eb"/>
+<rect x="909.78" y="224.46" width="2.32" height="165.54" fill="#15803d"/>
+<rect x="912.10" y="363.30" width="2.32" height="26.70" fill="#dc2626"/>
+<rect x="906.37" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-01: 13 issues closed, 29 pull requests merged, 7 pull requests closed without merging</title>
+<rect x="916.61" y="320.58" width="2.32" height="69.42" fill="#2563eb"/>
+<rect x="918.93" y="235.14" width="2.32" height="154.86" fill="#15803d"/>
+<rect x="921.24" y="352.62" width="2.32" height="37.38" fill="#dc2626"/>
+<rect x="915.51" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-02: 12 issues closed, 21 pull requests merged, 5 pull requests closed without merging</title>
+<rect x="925.76" y="325.92" width="2.32" height="64.08" fill="#2563eb"/>
+<rect x="928.07" y="277.86" width="2.32" height="112.14" fill="#15803d"/>
+<rect x="930.39" y="363.30" width="2.32" height="26.70" fill="#dc2626"/>
+<rect x="924.66" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-03: 6 issues closed, 18 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="934.90" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="937.22" y="293.88" width="2.32" height="96.12" fill="#15803d"/>
+<rect x="939.53" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="933.80" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-04: 6 issues closed, 16 pull requests merged, 1 pull requests closed without merging</title>
+<rect x="944.05" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="946.36" y="304.56" width="2.32" height="85.44" fill="#15803d"/>
+<rect x="948.68" y="384.66" width="2.32" height="5.34" fill="#dc2626"/>
+<rect x="942.95" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-05: 12 issues closed, 26 pull requests merged, 8 pull requests closed without merging</title>
+<rect x="953.19" y="325.92" width="2.32" height="64.08" fill="#2563eb"/>
+<rect x="955.51" y="251.16" width="2.32" height="138.84" fill="#15803d"/>
+<rect x="957.83" y="347.28" width="2.32" height="42.72" fill="#dc2626"/>
+<rect x="952.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-06: 7 issues closed, 11 pull requests merged, 0 pull requests closed without merging</title>
+<rect x="962.34" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="964.65" y="331.26" width="2.32" height="58.74" fill="#15803d"/>
+<rect x="966.97" y="390.00" width="2.32" height="0.00" fill="#dc2626"/>
+<rect x="961.24" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-07: 5 issues closed, 11 pull requests merged, 5 pull requests closed without merging</title>
+<rect x="971.48" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="973.80" y="331.26" width="2.32" height="58.74" fill="#15803d"/>
+<rect x="976.12" y="363.30" width="2.32" height="26.70" fill="#dc2626"/>
+<rect x="970.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-08: 12 issues closed, 16 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="980.63" y="325.92" width="2.32" height="64.08" fill="#2563eb"/>
+<rect x="982.94" y="304.56" width="2.32" height="85.44" fill="#15803d"/>
+<rect x="985.26" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="979.53" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-09: 10 issues closed, 8 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="989.77" y="336.60" width="2.32" height="53.40" fill="#2563eb"/>
+<rect x="992.09" y="347.28" width="2.32" height="42.72" fill="#15803d"/>
+<rect x="994.41" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="988.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-10: 7 issues closed, 31 pull requests merged, 2 pull requests closed without merging</title>
+<rect x="998.92" y="352.62" width="2.32" height="37.38" fill="#2563eb"/>
+<rect x="1001.23" y="224.46" width="2.32" height="165.54" fill="#15803d"/>
+<rect x="1003.55" y="379.32" width="2.32" height="10.68" fill="#dc2626"/>
+<rect x="997.82" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-11: 6 issues closed, 27 pull requests merged, 13 pull requests closed without merging</title>
+<rect x="1008.06" y="357.96" width="2.32" height="32.04" fill="#2563eb"/>
+<rect x="1010.38" y="245.82" width="2.32" height="144.18" fill="#15803d"/>
+<rect x="1012.70" y="320.58" width="2.32" height="69.42" fill="#dc2626"/>
+<rect x="1006.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-12: 8 issues closed, 17 pull requests merged, 8 pull requests closed without merging</title>
+<rect x="1017.21" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="1019.53" y="299.22" width="2.32" height="90.78" fill="#15803d"/>
+<rect x="1021.84" y="347.28" width="2.32" height="42.72" fill="#dc2626"/>
+<rect x="1016.11" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-01: 12 issues closed, 26 pull requests merged, 9 pull requests closed without merging</title>
+<rect x="1026.35" y="325.92" width="2.32" height="64.08" fill="#2563eb"/>
+<rect x="1028.67" y="251.16" width="2.32" height="138.84" fill="#15803d"/>
+<rect x="1030.99" y="341.94" width="2.32" height="48.06" fill="#dc2626"/>
+<rect x="1025.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-02: 11 issues closed, 25 pull requests merged, 7 pull requests closed without merging</title>
+<rect x="1035.50" y="331.26" width="2.32" height="58.74" fill="#2563eb"/>
+<rect x="1037.82" y="256.50" width="2.32" height="133.50" fill="#15803d"/>
+<rect x="1040.13" y="352.62" width="2.32" height="37.38" fill="#dc2626"/>
+<rect x="1034.40" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-03: 4 issues closed, 9 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="1044.64" y="368.64" width="2.32" height="21.36" fill="#2563eb"/>
+<rect x="1046.96" y="341.94" width="2.32" height="48.06" fill="#15803d"/>
+<rect x="1049.28" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="1043.55" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-04: 16 issues closed, 19 pull requests merged, 6 pull requests closed without merging</title>
+<rect x="1053.79" y="304.56" width="2.32" height="85.44" fill="#2563eb"/>
+<rect x="1056.11" y="288.54" width="2.32" height="101.46" fill="#15803d"/>
+<rect x="1058.42" y="357.96" width="2.32" height="32.04" fill="#dc2626"/>
+<rect x="1052.69" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-05: 14 issues closed, 32 pull requests merged, 4 pull requests closed without merging</title>
+<rect x="1062.94" y="315.24" width="2.32" height="74.76" fill="#2563eb"/>
+<rect x="1065.25" y="219.12" width="2.32" height="170.88" fill="#15803d"/>
+<rect x="1067.57" y="368.64" width="2.32" height="21.36" fill="#dc2626"/>
+<rect x="1061.84" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-06: 8 issues closed, 26 pull requests merged, 3 pull requests closed without merging</title>
+<rect x="1072.08" y="347.28" width="2.32" height="42.72" fill="#2563eb"/>
+<rect x="1074.40" y="251.16" width="2.32" height="138.84" fill="#15803d"/>
+<rect x="1076.71" y="373.98" width="2.32" height="16.02" fill="#dc2626"/>
+<rect x="1070.98" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-07: 10 issues closed, 22 pull requests merged, 11 pull requests closed without merging</title>
+<rect x="1081.23" y="336.60" width="2.32" height="53.40" fill="#2563eb"/>
+<rect x="1083.54" y="272.52" width="2.32" height="117.48" fill="#15803d"/>
+<rect x="1085.86" y="331.26" width="2.32" height="58.74" fill="#dc2626"/>
+<rect x="1080.13" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-08: 5 issues closed, 30 pull requests merged, 10 pull requests closed without merging</title>
+<rect x="1090.37" y="363.30" width="2.32" height="26.70" fill="#2563eb"/>
+<rect x="1092.69" y="229.80" width="2.32" height="160.20" fill="#15803d"/>
+<rect x="1095.00" y="336.60" width="2.32" height="53.40" fill="#dc2626"/>
+<rect x="1089.27" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-09: 9 issues closed, 24 pull requests merged, 11 pull requests closed without merging</title>
+<rect x="1099.52" y="341.94" width="2.32" height="48.06" fill="#2563eb"/>
+<rect x="1101.83" y="261.84" width="2.32" height="128.16" fill="#15803d"/>
+<rect x="1104.15" y="331.26" width="2.32" height="58.74" fill="#dc2626"/>
+<rect x="1098.42" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-10: 10 issues closed, 46 pull requests merged, 7 pull requests closed without merging</title>
+<rect x="1108.66" y="336.60" width="2.32" height="53.40" fill="#2563eb"/>
+<rect x="1110.98" y="144.36" width="2.32" height="245.64" fill="#15803d"/>
+<rect x="1113.30" y="352.62" width="2.32" height="37.38" fill="#dc2626"/>
+<rect x="1107.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-11: 9 issues closed, 23 pull requests merged, 5 pull requests closed without merging</title>
+<rect x="1117.81" y="341.94" width="2.32" height="48.06" fill="#2563eb"/>
+<rect x="1120.12" y="267.18" width="2.32" height="122.82" fill="#15803d"/>
+<rect x="1122.44" y="363.30" width="2.32" height="26.70" fill="#dc2626"/>
+<rect x="1116.71" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-12: 9 issues closed, 16 pull requests merged, 8 pull requests closed without merging</title>
+<rect x="1126.95" y="341.94" width="2.32" height="48.06" fill="#2563eb"/>
+<rect x="1129.27" y="304.56" width="2.32" height="85.44" fill="#15803d"/>
+<rect x="1131.59" y="347.28" width="2.32" height="42.72" fill="#dc2626"/>
+<rect x="1125.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<text x="65.00" y="412" font-size="12">2017</text>
+<text x="147.31" y="412" font-size="12">2018</text>
+<text x="257.05" y="412" font-size="12">2019</text>
+<text x="366.79" y="412" font-size="12">2020</text>
+<text x="476.54" y="412" font-size="12">2021</text>
+<text x="586.28" y="412" font-size="12">2022</text>
+<text x="696.03" y="412" font-size="12">2023</text>
+<text x="805.77" y="412" font-size="12">2024</text>
+<text x="915.51" y="412" font-size="12">2025</text>
+<text x="1025.26" y="412" font-size="12">2026</text>
+<text x="600" y="443" text-anchor="middle" font-size="13">Month closed or merged (UTC)</text>
+</svg>

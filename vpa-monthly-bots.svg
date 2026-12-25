@@ -1,0 +1,976 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" role="img" aria-labelledby="title subtitle" font-family="system-ui,sans-serif">
+<rect width="1160" height="460" fill="white"/>
+<text id="title" x="30" y="39" font-size="24" font-weight="bold">kubernetes/autoscaler: VPA issues and pull requests opened by bots per month</text>
+<text id="subtitle" x="30" y="64" font-size="14">Labeled area/vertical-pod-autoscaler &#183; 2017-04 to 2026-12, UTC; latest month is partial</text>
+<text x="30" y="92" font-size="14" fill="#7c3aed">Dependabot (250 total)</text>
+<text x="236" y="92" font-size="14" fill="#047857">Renovate (88 total)</text>
+<text x="418" y="92" font-size="14" fill="#be185d">k8s-infra-cherrypick-robot (43 total)</text>
+<line x1="65" x2="1135" y1="390.00" y2="390.00" stroke="#d1d5db"/>
+<text x="55" y="394.00" text-anchor="end" font-size="12">0</text>
+<line x1="65" x2="1135" y1="336.60" y2="336.60" stroke="#d1d5db"/>
+<text x="55" y="340.60" text-anchor="end" font-size="12">7</text>
+<line x1="65" x2="1135" y1="283.20" y2="283.20" stroke="#d1d5db"/>
+<text x="55" y="287.20" text-anchor="end" font-size="12">14</text>
+<line x1="65" x2="1135" y1="229.80" y2="229.80" stroke="#d1d5db"/>
+<text x="55" y="233.80" text-anchor="end" font-size="12">21</text>
+<line x1="65" x2="1135" y1="176.40" y2="176.40" stroke="#d1d5db"/>
+<text x="55" y="180.40" text-anchor="end" font-size="12">28</text>
+<line x1="65" x2="1135" y1="123.00" y2="123.00" stroke="#d1d5db"/>
+<text x="55" y="127.00" text-anchor="end" font-size="12">35</text>
+<line x1="147.31" x2="147.31" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="257.05" x2="257.05" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="366.79" x2="366.79" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="476.54" x2="476.54" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="586.28" x2="586.28" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="696.03" x2="696.03" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="805.77" x2="805.77" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="915.51" x2="915.51" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="1025.26" x2="1025.26" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<g><title>2017-04
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="66.10" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="68.41" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="70.73" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="65.00" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-05
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="75.24" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="77.56" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="79.88" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="74.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-06
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="84.39" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="86.70" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="89.02" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="83.29" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-07
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="93.53" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="95.85" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="98.17" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="92.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-08
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="102.68" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="105.00" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="107.31" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="101.58" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-09
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="111.82" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="114.14" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="116.46" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="110.73" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-10
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="120.97" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="123.29" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="125.60" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="119.87" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="130.11" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="132.43" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="134.75" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="129.02" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="139.26" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="141.58" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="143.89" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="138.16" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-01
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="148.41" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="150.72" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="153.04" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="147.31" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-02
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="157.55" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="159.87" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="162.18" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="156.45" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-03
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="166.70" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="169.01" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="171.33" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="165.60" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-04
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="175.84" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="178.16" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="180.47" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="174.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-05
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="184.99" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="187.30" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="189.62" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="183.89" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-06
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="194.13" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="196.45" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="198.77" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="193.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-07
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="203.28" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="205.59" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="207.91" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="202.18" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-08
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="212.42" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="214.74" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="217.06" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="211.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-09
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="221.57" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="223.88" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="226.20" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="220.47" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-10
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="230.71" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="233.03" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="235.35" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="229.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="239.86" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="242.17" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="244.49" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="238.76" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="249.00" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="251.32" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="253.64" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="247.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-01
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="258.15" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="260.47" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="262.78" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="257.05" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-02
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="267.29" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="269.61" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="271.93" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="266.20" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-03
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="276.44" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="278.76" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="281.07" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="275.34" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-04
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="285.58" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="287.90" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="290.22" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="284.49" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-05
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="294.73" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="297.05" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="299.36" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="293.63" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-06
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="303.88" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="306.19" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="308.51" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="302.78" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-07
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="313.02" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="315.34" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="317.65" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="311.92" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-08
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="322.17" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="324.48" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="326.80" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="321.07" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-09
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="331.31" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="333.63" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="335.94" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="330.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-10
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="340.46" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="342.77" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="345.09" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="339.36" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="349.60" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="351.92" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="354.24" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="348.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="358.75" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="361.06" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="363.38" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="357.65" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-01
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="367.89" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="370.21" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="372.53" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="366.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-02
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="377.04" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="379.35" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="381.67" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="375.94" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-03
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="386.18" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="388.50" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="390.82" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="385.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-04
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="395.33" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="397.65" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="399.96" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="394.23" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-05
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="404.47" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="406.79" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="409.11" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="403.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-06
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="413.62" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="415.94" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="418.25" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="412.52" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-07
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="422.76" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="425.08" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="427.40" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="421.67" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-08
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="431.91" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="434.23" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="436.54" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="430.81" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-09
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="441.05" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="443.37" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="445.69" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="439.96" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-10
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="450.20" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="452.52" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="454.83" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="449.10" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="459.35" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="461.66" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="463.98" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="458.25" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="468.49" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="470.81" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="473.12" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="467.39" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-01
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="477.64" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="479.95" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="482.27" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="476.54" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-02
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="486.78" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="489.10" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="491.41" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="485.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-03
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="495.93" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="498.24" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="500.56" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="494.83" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-04
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="505.07" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="507.39" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="509.71" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="503.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-05
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="514.22" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="516.53" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="518.85" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="513.12" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-06
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="523.36" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="525.68" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="528.00" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="522.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-07
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="532.51" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="534.82" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="537.14" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="531.41" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-08
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="541.65" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="543.97" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="546.29" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="540.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-09
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="550.80" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="553.12" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="555.43" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="549.70" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-10
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="559.94" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="562.26" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="564.58" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="558.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="569.09" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="571.41" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="573.72" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="567.99" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="578.23" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="580.55" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="582.87" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="577.14" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-01
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="587.38" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="589.70" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="592.01" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="586.28" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-02
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="596.52" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="598.84" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="601.16" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="595.43" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-03
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="605.67" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="607.99" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="610.30" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="604.57" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-04
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="614.82" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="617.13" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="619.45" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="613.72" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-05
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="623.96" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="626.28" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="628.59" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="622.86" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-06
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="633.11" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="635.42" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="637.74" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="632.01" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-07
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="642.25" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="644.57" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="646.88" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="641.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-08
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="651.40" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="653.71" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="656.03" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="650.30" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-09
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="660.54" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="662.86" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="665.18" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="659.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-10
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="669.69" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="672.00" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="674.32" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="668.59" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="678.83" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="681.15" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="683.47" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="677.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="687.98" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="690.29" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="692.61" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="686.88" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-01
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="697.12" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="699.44" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="701.76" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="696.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-02
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="706.27" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="708.59" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="710.90" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="705.17" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-03
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="715.41" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="717.73" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="720.05" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="714.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-04
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="724.56" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="726.88" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="729.19" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="723.46" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-05
+Dependabot: 0 issues, 1 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="733.70" y="382.37" width="2.32" height="7.63" fill="#7c3aed"/>
+<rect x="736.02" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="738.34" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="732.61" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-06
+Dependabot: 0 issues, 1 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="742.85" y="382.37" width="2.32" height="7.63" fill="#7c3aed"/>
+<rect x="745.17" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="747.48" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="741.75" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-07
+Dependabot: 0 issues, 1 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="751.99" y="382.37" width="2.32" height="7.63" fill="#7c3aed"/>
+<rect x="754.31" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="756.63" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="750.90" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-08
+Dependabot: 0 issues, 2 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="761.14" y="374.74" width="2.32" height="15.26" fill="#7c3aed"/>
+<rect x="763.46" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="765.77" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="760.04" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-09
+Dependabot: 0 issues, 1 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="770.29" y="382.37" width="2.32" height="7.63" fill="#7c3aed"/>
+<rect x="772.60" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="774.92" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="769.19" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-10
+Dependabot: 0 issues, 2 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="779.43" y="374.74" width="2.32" height="15.26" fill="#7c3aed"/>
+<rect x="781.75" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="784.06" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="778.33" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-11
+Dependabot: 0 issues, 1 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="788.58" y="382.37" width="2.32" height="7.63" fill="#7c3aed"/>
+<rect x="790.89" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="793.21" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="787.48" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-12
+Dependabot: 0 issues, 1 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="797.72" y="382.37" width="2.32" height="7.63" fill="#7c3aed"/>
+<rect x="800.04" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="802.35" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="796.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-01
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="806.87" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="809.18" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="811.50" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="805.77" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-02
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="816.01" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="818.33" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="820.65" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="814.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-03
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="825.16" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="827.47" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="829.79" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="824.06" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-04
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="834.30" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="836.62" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="838.94" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="833.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-05
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 1 pull requests</title>
+<rect x="843.45" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="845.76" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="848.08" y="382.37" width="2.32" height="7.63" fill="#be185d"/>
+<rect x="842.35" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-06
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="852.59" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="854.91" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="857.23" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="851.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-07
+Dependabot: 0 issues, 6 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="861.74" y="344.23" width="2.32" height="45.77" fill="#7c3aed"/>
+<rect x="864.06" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="866.37" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="860.64" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-08
+Dependabot: 0 issues, 6 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 1 pull requests</title>
+<rect x="870.88" y="344.23" width="2.32" height="45.77" fill="#7c3aed"/>
+<rect x="873.20" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="875.52" y="382.37" width="2.32" height="7.63" fill="#be185d"/>
+<rect x="869.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-09
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="880.03" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="882.35" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="884.66" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="878.93" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-10
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="889.17" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="891.49" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="893.81" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="888.08" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-11
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="898.32" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="900.64" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="902.95" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="897.22" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-12
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="907.46" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="909.78" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="912.10" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="906.37" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-01
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 1 pull requests</title>
+<rect x="916.61" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="918.93" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="921.24" y="382.37" width="2.32" height="7.63" fill="#be185d"/>
+<rect x="915.51" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-02
+Dependabot: 0 issues, 6 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="925.76" y="344.23" width="2.32" height="45.77" fill="#7c3aed"/>
+<rect x="928.07" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="930.39" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="924.66" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-03
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="934.90" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="937.22" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="939.53" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="933.80" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-04
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 1 pull requests</title>
+<rect x="944.05" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="946.36" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="948.68" y="382.37" width="2.32" height="7.63" fill="#be185d"/>
+<rect x="942.95" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-05
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 3 pull requests</title>
+<rect x="953.19" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="955.51" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="957.83" y="367.11" width="2.32" height="22.89" fill="#be185d"/>
+<rect x="952.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-06
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 4 pull requests</title>
+<rect x="962.34" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="964.65" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="966.97" y="359.49" width="2.32" height="30.51" fill="#be185d"/>
+<rect x="961.24" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-07
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="971.48" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="973.80" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="976.12" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="970.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-08
+Dependabot: 0 issues, 6 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 2 pull requests</title>
+<rect x="980.63" y="344.23" width="2.32" height="45.77" fill="#7c3aed"/>
+<rect x="982.94" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="985.26" y="374.74" width="2.32" height="15.26" fill="#be185d"/>
+<rect x="979.53" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-09
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 1 pull requests</title>
+<rect x="989.77" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="992.09" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="994.41" y="382.37" width="2.32" height="7.63" fill="#be185d"/>
+<rect x="988.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-10
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 2 pull requests</title>
+<rect x="998.92" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="1001.23" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1003.55" y="374.74" width="2.32" height="15.26" fill="#be185d"/>
+<rect x="997.82" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-11
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 4 pull requests</title>
+<rect x="1008.06" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="1010.38" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1012.70" y="359.49" width="2.32" height="30.51" fill="#be185d"/>
+<rect x="1006.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-12
+Dependabot: 0 issues, 3 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1017.21" y="367.11" width="2.32" height="22.89" fill="#7c3aed"/>
+<rect x="1019.53" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1021.84" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1016.11" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-01
+Dependabot: 0 issues, 6 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 2 pull requests</title>
+<rect x="1026.35" y="344.23" width="2.32" height="45.77" fill="#7c3aed"/>
+<rect x="1028.67" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1030.99" y="374.74" width="2.32" height="15.26" fill="#be185d"/>
+<rect x="1025.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-02
+Dependabot: 0 issues, 9 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1035.50" y="321.34" width="2.32" height="68.66" fill="#7c3aed"/>
+<rect x="1037.82" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1040.13" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1034.40" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-03
+Dependabot: 0 issues, 7 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1044.64" y="336.60" width="2.32" height="53.40" fill="#7c3aed"/>
+<rect x="1046.96" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1049.28" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1043.55" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-04
+Dependabot: 0 issues, 4 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1053.79" y="359.49" width="2.32" height="30.51" fill="#7c3aed"/>
+<rect x="1056.11" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1058.42" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1052.69" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-05
+Dependabot: 0 issues, 21 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1062.94" y="229.80" width="2.32" height="160.20" fill="#7c3aed"/>
+<rect x="1065.25" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1067.57" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1061.84" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-06
+Dependabot: 0 issues, 27 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 5 pull requests</title>
+<rect x="1072.08" y="184.03" width="2.32" height="205.97" fill="#7c3aed"/>
+<rect x="1074.40" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1076.71" y="351.86" width="2.32" height="38.14" fill="#be185d"/>
+<rect x="1070.98" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-07
+Dependabot: 0 issues, 17 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 4 pull requests</title>
+<rect x="1081.23" y="260.31" width="2.32" height="129.69" fill="#7c3aed"/>
+<rect x="1083.54" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1085.86" y="359.49" width="2.32" height="30.51" fill="#be185d"/>
+<rect x="1080.13" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-08
+Dependabot: 0 issues, 19 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1090.37" y="245.06" width="2.32" height="144.94" fill="#7c3aed"/>
+<rect x="1092.69" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1095.00" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1089.27" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-09
+Dependabot: 0 issues, 18 pull requests
+Renovate: 0 issues, 0 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 3 pull requests</title>
+<rect x="1099.52" y="252.69" width="2.32" height="137.31" fill="#7c3aed"/>
+<rect x="1101.83" y="390.00" width="2.32" height="0.00" fill="#047857"/>
+<rect x="1104.15" y="367.11" width="2.32" height="22.89" fill="#be185d"/>
+<rect x="1098.42" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-10
+Dependabot: 0 issues, 25 pull requests
+Renovate: 1 issues, 30 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 3 pull requests</title>
+<rect x="1108.66" y="199.29" width="2.32" height="190.71" fill="#7c3aed"/>
+<rect x="1110.98" y="153.51" width="2.32" height="236.49" fill="#047857"/>
+<rect x="1113.30" y="367.11" width="2.32" height="22.89" fill="#be185d"/>
+<rect x="1107.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-11
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 31 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 6 pull requests</title>
+<rect x="1117.81" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="1120.12" y="153.51" width="2.32" height="236.49" fill="#047857"/>
+<rect x="1122.44" y="344.23" width="2.32" height="45.77" fill="#be185d"/>
+<rect x="1116.71" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-12
+Dependabot: 0 issues, 0 pull requests
+Renovate: 0 issues, 26 pull requests
+k8s-infra-cherrypick-robot: 0 issues, 0 pull requests</title>
+<rect x="1126.95" y="390.00" width="2.32" height="0.00" fill="#7c3aed"/>
+<rect x="1129.27" y="191.66" width="2.32" height="198.34" fill="#047857"/>
+<rect x="1131.59" y="390.00" width="2.32" height="0.00" fill="#be185d"/>
+<rect x="1125.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<text x="65.00" y="412" font-size="12">2017</text>
+<text x="147.31" y="412" font-size="12">2018</text>
+<text x="257.05" y="412" font-size="12">2019</text>
+<text x="366.79" y="412" font-size="12">2020</text>
+<text x="476.54" y="412" font-size="12">2021</text>
+<text x="586.28" y="412" font-size="12">2022</text>
+<text x="696.03" y="412" font-size="12">2023</text>
+<text x="805.77" y="412" font-size="12">2024</text>
+<text x="915.51" y="412" font-size="12">2025</text>
+<text x="1025.26" y="412" font-size="12">2026</text>
+<text x="600" y="443" text-anchor="middle" font-size="13">Month opened (UTC)</text>
+</svg>
