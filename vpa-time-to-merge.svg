@@ -1,0 +1,352 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" role="img" aria-labelledby="title subtitle" font-family="system-ui,sans-serif">
+<rect width="1160" height="460" fill="white"/>
+<text id="title" x="30" y="39" font-size="24" font-weight="bold">kubernetes/autoscaler: VPA days from opening to merge</text>
+<text id="subtitle" x="30" y="64" font-size="14">Labeled area/vertical-pod-autoscaler &#183; 2017-04 to 2026-12, UTC; latest month is partial &#183; excludes Dependabot, Renovate and k8s-infra-cherrypick-robot</text>
+<text x="30" y="92" font-size="14" fill="#15803d">Median days to merge (1.4 overall)</text>
+<text x="332" y="92" font-size="14" fill="#7c3aed">90th percentile days to merge (28.6 overall)</text>
+<line x1="65" x2="1135" y1="390.00" y2="390.00" stroke="#d1d5db"/>
+<text x="55" y="394.00" text-anchor="end" font-size="12">0</text>
+<line x1="65" x2="1135" y1="336.60" y2="336.60" stroke="#d1d5db"/>
+<text x="55" y="340.60" text-anchor="end" font-size="12">67</text>
+<line x1="65" x2="1135" y1="283.20" y2="283.20" stroke="#d1d5db"/>
+<text x="55" y="287.20" text-anchor="end" font-size="12">134</text>
+<line x1="65" x2="1135" y1="229.80" y2="229.80" stroke="#d1d5db"/>
+<text x="55" y="233.80" text-anchor="end" font-size="12">201</text>
+<line x1="65" x2="1135" y1="176.40" y2="176.40" stroke="#d1d5db"/>
+<text x="55" y="180.40" text-anchor="end" font-size="12">268</text>
+<line x1="65" x2="1135" y1="123.00" y2="123.00" stroke="#d1d5db"/>
+<text x="55" y="127.00" text-anchor="end" font-size="12">335</text>
+<line x1="147.31" x2="147.31" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="257.05" x2="257.05" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="366.79" x2="366.79" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="476.54" x2="476.54" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="586.28" x2="586.28" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="696.03" x2="696.03" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="805.77" x2="805.77" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="915.51" x2="915.51" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<line x1="1025.26" x2="1025.26" y1="123" y2="390" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<circle cx="69.57" cy="384.93" r="2" fill="#15803d"/>
+<circle cx="87.86" cy="390.00" r="2" fill="#15803d"/>
+<circle cx="97.01" cy="387.25" r="2" fill="#15803d"/>
+<circle cx="106.15" cy="374.85" r="2" fill="#15803d"/>
+<circle cx="115.30" cy="379.12" r="2" fill="#15803d"/>
+<circle cx="124.44" cy="336.76" r="2" fill="#15803d"/>
+<circle cx="133.59" cy="366.84" r="2" fill="#15803d"/>
+<circle cx="142.74" cy="389.96" r="2" fill="#15803d"/>
+<circle cx="151.88" cy="388.77" r="2" fill="#15803d"/>
+<circle cx="161.03" cy="389.99" r="2" fill="#15803d"/>
+<circle cx="170.17" cy="389.99" r="2" fill="#15803d"/>
+<circle cx="179.32" cy="387.39" r="2" fill="#15803d"/>
+<circle cx="188.46" cy="389.47" r="2" fill="#15803d"/>
+<circle cx="215.90" cy="388.79" r="2" fill="#15803d"/>
+<circle cx="225.04" cy="389.27" r="2" fill="#15803d"/>
+<circle cx="234.19" cy="380.86" r="2" fill="#15803d"/>
+<circle cx="243.33" cy="389.93" r="2" fill="#15803d"/>
+<circle cx="252.48" cy="381.56" r="2" fill="#15803d"/>
+<circle cx="261.62" cy="389.20" r="2" fill="#15803d"/>
+<circle cx="270.77" cy="383.63" r="2" fill="#15803d"/>
+<circle cx="289.06" cy="389.94" r="2" fill="#15803d"/>
+<circle cx="298.21" cy="387.18" r="2" fill="#15803d"/>
+<circle cx="307.35" cy="389.93" r="2" fill="#15803d"/>
+<circle cx="316.50" cy="387.56" r="2" fill="#15803d"/>
+<circle cx="325.64" cy="389.97" r="2" fill="#15803d"/>
+<circle cx="334.79" cy="389.97" r="2" fill="#15803d"/>
+<circle cx="343.93" cy="354.95" r="2" fill="#15803d"/>
+<circle cx="371.37" cy="386.99" r="2" fill="#15803d"/>
+<circle cx="389.66" cy="389.31" r="2" fill="#15803d"/>
+<circle cx="398.80" cy="380.65" r="2" fill="#15803d"/>
+<circle cx="407.95" cy="388.09" r="2" fill="#15803d"/>
+<circle cx="453.68" cy="389.94" r="2" fill="#15803d"/>
+<circle cx="471.97" cy="345.54" r="2" fill="#15803d"/>
+<circle cx="545.13" cy="340.91" r="2" fill="#15803d"/>
+<circle cx="554.27" cy="386.60" r="2" fill="#15803d"/>
+<circle cx="563.42" cy="375.45" r="2" fill="#15803d"/>
+<circle cx="572.56" cy="263.20" r="2" fill="#15803d"/>
+<circle cx="581.71" cy="388.31" r="2" fill="#15803d"/>
+<circle cx="590.85" cy="377.39" r="2" fill="#15803d"/>
+<circle cx="600.00" cy="385.22" r="2" fill="#15803d"/>
+<circle cx="609.15" cy="385.38" r="2" fill="#15803d"/>
+<circle cx="618.29" cy="389.89" r="2" fill="#15803d"/>
+<circle cx="627.44" cy="389.84" r="2" fill="#15803d"/>
+<circle cx="636.58" cy="383.55" r="2" fill="#15803d"/>
+<circle cx="645.73" cy="367.73" r="2" fill="#15803d"/>
+<circle cx="654.87" cy="387.31" r="2" fill="#15803d"/>
+<circle cx="664.02" cy="386.03" r="2" fill="#15803d"/>
+<circle cx="673.16" cy="372.12" r="2" fill="#15803d"/>
+<circle cx="682.31" cy="383.37" r="2" fill="#15803d"/>
+<circle cx="691.45" cy="386.23" r="2" fill="#15803d"/>
+<circle cx="700.60" cy="345.35" r="2" fill="#15803d"/>
+<circle cx="709.74" cy="388.53" r="2" fill="#15803d"/>
+<circle cx="718.89" cy="389.28" r="2" fill="#15803d"/>
+<circle cx="737.18" cy="387.50" r="2" fill="#15803d"/>
+<circle cx="746.32" cy="389.43" r="2" fill="#15803d"/>
+<circle cx="755.47" cy="386.77" r="2" fill="#15803d"/>
+<circle cx="764.62" cy="383.59" r="2" fill="#15803d"/>
+<circle cx="773.76" cy="389.68" r="2" fill="#15803d"/>
+<circle cx="782.91" cy="384.03" r="2" fill="#15803d"/>
+<circle cx="792.05" cy="379.91" r="2" fill="#15803d"/>
+<circle cx="801.20" cy="386.85" r="2" fill="#15803d"/>
+<circle cx="810.34" cy="363.61" r="2" fill="#15803d"/>
+<circle cx="819.49" cy="385.03" r="2" fill="#15803d"/>
+<circle cx="828.63" cy="388.45" r="2" fill="#15803d"/>
+<circle cx="837.78" cy="389.52" r="2" fill="#15803d"/>
+<circle cx="846.92" cy="389.00" r="2" fill="#15803d"/>
+<circle cx="856.07" cy="382.96" r="2" fill="#15803d"/>
+<circle cx="865.21" cy="385.29" r="2" fill="#15803d"/>
+<circle cx="874.36" cy="389.24" r="2" fill="#15803d"/>
+<circle cx="883.50" cy="363.98" r="2" fill="#15803d"/>
+<circle cx="892.65" cy="376.63" r="2" fill="#15803d"/>
+<circle cx="901.79" cy="383.50" r="2" fill="#15803d"/>
+<circle cx="910.94" cy="388.81" r="2" fill="#15803d"/>
+<circle cx="920.09" cy="388.60" r="2" fill="#15803d"/>
+<circle cx="929.23" cy="389.25" r="2" fill="#15803d"/>
+<circle cx="938.38" cy="385.94" r="2" fill="#15803d"/>
+<circle cx="947.52" cy="389.69" r="2" fill="#15803d"/>
+<circle cx="956.67" cy="389.37" r="2" fill="#15803d"/>
+<circle cx="965.81" cy="389.46" r="2" fill="#15803d"/>
+<circle cx="974.96" cy="379.86" r="2" fill="#15803d"/>
+<circle cx="984.10" cy="388.65" r="2" fill="#15803d"/>
+<circle cx="993.25" cy="389.56" r="2" fill="#15803d"/>
+<circle cx="1002.39" cy="388.48" r="2" fill="#15803d"/>
+<circle cx="1011.54" cy="389.11" r="2" fill="#15803d"/>
+<circle cx="1020.68" cy="388.15" r="2" fill="#15803d"/>
+<circle cx="1029.83" cy="388.69" r="2" fill="#15803d"/>
+<circle cx="1038.97" cy="388.89" r="2" fill="#15803d"/>
+<circle cx="1048.12" cy="388.57" r="2" fill="#15803d"/>
+<circle cx="1057.26" cy="389.18" r="2" fill="#15803d"/>
+<circle cx="1066.41" cy="388.72" r="2" fill="#15803d"/>
+<circle cx="1075.56" cy="388.65" r="2" fill="#15803d"/>
+<circle cx="1084.70" cy="389.45" r="2" fill="#15803d"/>
+<circle cx="1093.85" cy="389.40" r="2" fill="#15803d"/>
+<circle cx="1102.99" cy="389.71" r="2" fill="#15803d"/>
+<circle cx="1112.14" cy="389.61" r="2" fill="#15803d"/>
+<circle cx="1121.28" cy="389.27" r="2" fill="#15803d"/>
+<circle cx="1130.43" cy="388.86" r="2" fill="#15803d"/>
+<path d="M69.57 384.93 M87.86 390.00 L97.01 387.25 L106.15 374.85 L115.30 379.12 L124.44 336.76 L133.59 366.84 L142.74 389.96 L151.88 388.77 L161.03 389.99 L170.17 389.99 L179.32 387.39 L188.46 389.47 M215.90 388.79 L225.04 389.27 L234.19 380.86 L243.33 389.93 L252.48 381.56 L261.62 389.20 L270.77 383.63 M289.06 389.94 L298.21 387.18 L307.35 389.93 L316.50 387.56 L325.64 389.97 L334.79 389.97 L343.93 354.95 M371.37 386.99 M389.66 389.31 L398.80 380.65 L407.95 388.09 M453.68 389.94 M471.97 345.54 M545.13 340.91 L554.27 386.60 L563.42 375.45 L572.56 263.20 L581.71 388.31 L590.85 377.39 L600.00 385.22 L609.15 385.38 L618.29 389.89 L627.44 389.84 L636.58 383.55 L645.73 367.73 L654.87 387.31 L664.02 386.03 L673.16 372.12 L682.31 383.37 L691.45 386.23 L700.60 345.35 L709.74 388.53 L718.89 389.28 M737.18 387.50 L746.32 389.43 L755.47 386.77 L764.62 383.59 L773.76 389.68 L782.91 384.03 L792.05 379.91 L801.20 386.85 L810.34 363.61 L819.49 385.03 L828.63 388.45 L837.78 389.52 L846.92 389.00 L856.07 382.96 L865.21 385.29 L874.36 389.24 L883.50 363.98 L892.65 376.63 L901.79 383.50 L910.94 388.81 L920.09 388.60 L929.23 389.25 L938.38 385.94 L947.52 389.69 L956.67 389.37 L965.81 389.46 L974.96 379.86 L984.10 388.65 L993.25 389.56 L1002.39 388.48 L1011.54 389.11 L1020.68 388.15 L1029.83 388.69 L1038.97 388.89 L1048.12 388.57 L1057.26 389.18 L1066.41 388.72 L1075.56 388.65 L1084.70 389.45 L1093.85 389.40 L1102.99 389.71 L1112.14 389.61 L1121.28 389.27 L1130.43 388.86 " fill="none" stroke="#15803d" stroke-width="2"/>
+<circle cx="69.57" cy="383.93" r="2" fill="#7c3aed"/>
+<circle cx="87.86" cy="390.00" r="2" fill="#7c3aed"/>
+<circle cx="97.01" cy="356.00" r="2" fill="#7c3aed"/>
+<circle cx="106.15" cy="359.71" r="2" fill="#7c3aed"/>
+<circle cx="115.30" cy="379.12" r="2" fill="#7c3aed"/>
+<circle cx="124.44" cy="306.36" r="2" fill="#7c3aed"/>
+<circle cx="133.59" cy="366.84" r="2" fill="#7c3aed"/>
+<circle cx="142.74" cy="389.96" r="2" fill="#7c3aed"/>
+<circle cx="151.88" cy="327.15" r="2" fill="#7c3aed"/>
+<circle cx="161.03" cy="389.99" r="2" fill="#7c3aed"/>
+<circle cx="170.17" cy="389.99" r="2" fill="#7c3aed"/>
+<circle cx="179.32" cy="386.43" r="2" fill="#7c3aed"/>
+<circle cx="188.46" cy="388.98" r="2" fill="#7c3aed"/>
+<circle cx="215.90" cy="378.11" r="2" fill="#7c3aed"/>
+<circle cx="225.04" cy="387.35" r="2" fill="#7c3aed"/>
+<circle cx="234.19" cy="373.12" r="2" fill="#7c3aed"/>
+<circle cx="243.33" cy="389.92" r="2" fill="#7c3aed"/>
+<circle cx="252.48" cy="370.09" r="2" fill="#7c3aed"/>
+<circle cx="261.62" cy="385.18" r="2" fill="#7c3aed"/>
+<circle cx="270.77" cy="311.10" r="2" fill="#7c3aed"/>
+<circle cx="289.06" cy="388.95" r="2" fill="#7c3aed"/>
+<circle cx="298.21" cy="383.72" r="2" fill="#7c3aed"/>
+<circle cx="307.35" cy="389.93" r="2" fill="#7c3aed"/>
+<circle cx="316.50" cy="387.56" r="2" fill="#7c3aed"/>
+<circle cx="325.64" cy="389.37" r="2" fill="#7c3aed"/>
+<circle cx="334.79" cy="387.80" r="2" fill="#7c3aed"/>
+<circle cx="343.93" cy="354.95" r="2" fill="#7c3aed"/>
+<circle cx="371.37" cy="280.12" r="2" fill="#7c3aed"/>
+<circle cx="389.66" cy="387.77" r="2" fill="#7c3aed"/>
+<circle cx="398.80" cy="380.65" r="2" fill="#7c3aed"/>
+<circle cx="407.95" cy="363.04" r="2" fill="#7c3aed"/>
+<circle cx="453.68" cy="389.72" r="2" fill="#7c3aed"/>
+<circle cx="471.97" cy="345.54" r="2" fill="#7c3aed"/>
+<circle cx="545.13" cy="313.30" r="2" fill="#7c3aed"/>
+<circle cx="554.27" cy="378.05" r="2" fill="#7c3aed"/>
+<circle cx="563.42" cy="374.15" r="2" fill="#7c3aed"/>
+<circle cx="572.56" cy="254.84" r="2" fill="#7c3aed"/>
+<circle cx="581.71" cy="372.43" r="2" fill="#7c3aed"/>
+<circle cx="590.85" cy="368.57" r="2" fill="#7c3aed"/>
+<circle cx="600.00" cy="382.27" r="2" fill="#7c3aed"/>
+<circle cx="609.15" cy="385.26" r="2" fill="#7c3aed"/>
+<circle cx="618.29" cy="375.85" r="2" fill="#7c3aed"/>
+<circle cx="627.44" cy="389.11" r="2" fill="#7c3aed"/>
+<circle cx="636.58" cy="345.27" r="2" fill="#7c3aed"/>
+<circle cx="645.73" cy="367.73" r="2" fill="#7c3aed"/>
+<circle cx="654.87" cy="308.85" r="2" fill="#7c3aed"/>
+<circle cx="664.02" cy="252.94" r="2" fill="#7c3aed"/>
+<circle cx="673.16" cy="296.71" r="2" fill="#7c3aed"/>
+<circle cx="682.31" cy="369.50" r="2" fill="#7c3aed"/>
+<circle cx="691.45" cy="201.93" r="2" fill="#7c3aed"/>
+<circle cx="700.60" cy="313.54" r="2" fill="#7c3aed"/>
+<circle cx="709.74" cy="378.09" r="2" fill="#7c3aed"/>
+<circle cx="718.89" cy="381.44" r="2" fill="#7c3aed"/>
+<circle cx="737.18" cy="365.22" r="2" fill="#7c3aed"/>
+<circle cx="746.32" cy="364.50" r="2" fill="#7c3aed"/>
+<circle cx="755.47" cy="375.86" r="2" fill="#7c3aed"/>
+<circle cx="764.62" cy="124.33" r="2" fill="#7c3aed"/>
+<circle cx="773.76" cy="246.04" r="2" fill="#7c3aed"/>
+<circle cx="782.91" cy="373.76" r="2" fill="#7c3aed"/>
+<circle cx="792.05" cy="205.05" r="2" fill="#7c3aed"/>
+<circle cx="801.20" cy="384.45" r="2" fill="#7c3aed"/>
+<circle cx="810.34" cy="363.61" r="2" fill="#7c3aed"/>
+<circle cx="819.49" cy="379.53" r="2" fill="#7c3aed"/>
+<circle cx="828.63" cy="384.71" r="2" fill="#7c3aed"/>
+<circle cx="837.78" cy="372.96" r="2" fill="#7c3aed"/>
+<circle cx="846.92" cy="355.69" r="2" fill="#7c3aed"/>
+<circle cx="856.07" cy="319.00" r="2" fill="#7c3aed"/>
+<circle cx="865.21" cy="330.32" r="2" fill="#7c3aed"/>
+<circle cx="874.36" cy="384.41" r="2" fill="#7c3aed"/>
+<circle cx="883.50" cy="318.98" r="2" fill="#7c3aed"/>
+<circle cx="892.65" cy="340.95" r="2" fill="#7c3aed"/>
+<circle cx="901.79" cy="358.00" r="2" fill="#7c3aed"/>
+<circle cx="910.94" cy="382.16" r="2" fill="#7c3aed"/>
+<circle cx="920.09" cy="364.16" r="2" fill="#7c3aed"/>
+<circle cx="929.23" cy="374.98" r="2" fill="#7c3aed"/>
+<circle cx="938.38" cy="372.37" r="2" fill="#7c3aed"/>
+<circle cx="947.52" cy="381.33" r="2" fill="#7c3aed"/>
+<circle cx="956.67" cy="382.19" r="2" fill="#7c3aed"/>
+<circle cx="965.81" cy="384.01" r="2" fill="#7c3aed"/>
+<circle cx="974.96" cy="365.93" r="2" fill="#7c3aed"/>
+<circle cx="984.10" cy="374.68" r="2" fill="#7c3aed"/>
+<circle cx="993.25" cy="340.58" r="2" fill="#7c3aed"/>
+<circle cx="1002.39" cy="380.23" r="2" fill="#7c3aed"/>
+<circle cx="1011.54" cy="373.93" r="2" fill="#7c3aed"/>
+<circle cx="1020.68" cy="354.08" r="2" fill="#7c3aed"/>
+<circle cx="1029.83" cy="363.96" r="2" fill="#7c3aed"/>
+<circle cx="1038.97" cy="375.81" r="2" fill="#7c3aed"/>
+<circle cx="1048.12" cy="329.56" r="2" fill="#7c3aed"/>
+<circle cx="1057.26" cy="376.55" r="2" fill="#7c3aed"/>
+<circle cx="1066.41" cy="364.92" r="2" fill="#7c3aed"/>
+<circle cx="1075.56" cy="379.54" r="2" fill="#7c3aed"/>
+<circle cx="1084.70" cy="383.63" r="2" fill="#7c3aed"/>
+<circle cx="1093.85" cy="385.84" r="2" fill="#7c3aed"/>
+<circle cx="1102.99" cy="362.93" r="2" fill="#7c3aed"/>
+<circle cx="1112.14" cy="355.04" r="2" fill="#7c3aed"/>
+<circle cx="1121.28" cy="383.43" r="2" fill="#7c3aed"/>
+<circle cx="1130.43" cy="339.53" r="2" fill="#7c3aed"/>
+<path d="M69.57 383.93 M87.86 390.00 L97.01 356.00 L106.15 359.71 L115.30 379.12 L124.44 306.36 L133.59 366.84 L142.74 389.96 L151.88 327.15 L161.03 389.99 L170.17 389.99 L179.32 386.43 L188.46 388.98 M215.90 378.11 L225.04 387.35 L234.19 373.12 L243.33 389.92 L252.48 370.09 L261.62 385.18 L270.77 311.10 M289.06 388.95 L298.21 383.72 L307.35 389.93 L316.50 387.56 L325.64 389.37 L334.79 387.80 L343.93 354.95 M371.37 280.12 M389.66 387.77 L398.80 380.65 L407.95 363.04 M453.68 389.72 M471.97 345.54 M545.13 313.30 L554.27 378.05 L563.42 374.15 L572.56 254.84 L581.71 372.43 L590.85 368.57 L600.00 382.27 L609.15 385.26 L618.29 375.85 L627.44 389.11 L636.58 345.27 L645.73 367.73 L654.87 308.85 L664.02 252.94 L673.16 296.71 L682.31 369.50 L691.45 201.93 L700.60 313.54 L709.74 378.09 L718.89 381.44 M737.18 365.22 L746.32 364.50 L755.47 375.86 L764.62 124.33 L773.76 246.04 L782.91 373.76 L792.05 205.05 L801.20 384.45 L810.34 363.61 L819.49 379.53 L828.63 384.71 L837.78 372.96 L846.92 355.69 L856.07 319.00 L865.21 330.32 L874.36 384.41 L883.50 318.98 L892.65 340.95 L901.79 358.00 L910.94 382.16 L920.09 364.16 L929.23 374.98 L938.38 372.37 L947.52 381.33 L956.67 382.19 L965.81 384.01 L974.96 365.93 L984.10 374.68 L993.25 340.58 L1002.39 380.23 L1011.54 373.93 L1020.68 354.08 L1029.83 363.96 L1038.97 375.81 L1048.12 329.56 L1057.26 376.55 L1066.41 364.92 L1075.56 379.54 L1084.70 383.63 L1093.85 385.84 L1102.99 362.93 L1112.14 355.04 L1121.28 383.43 L1130.43 339.53 " fill="none" stroke="#7c3aed" stroke-width="2"/>
+<g><title>2017-04: 2 pull requests merged; median 6.4 days, 90th percentile 7.6 days</title><rect x="65.00" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-05: no pull requests merged</title><rect x="74.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-06: 1 pull requests merged; median 0.0 days, 90th percentile 0.0 days</title><rect x="83.29" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-07: 3 pull requests merged; median 3.4 days, 90th percentile 42.7 days</title><rect x="92.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-08: 2 pull requests merged; median 19.0 days, 90th percentile 38.0 days</title><rect x="101.58" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-09: 1 pull requests merged; median 13.7 days, 90th percentile 13.7 days</title><rect x="110.73" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-10: 2 pull requests merged; median 66.8 days, 90th percentile 104.9 days</title><rect x="119.87" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-11: 1 pull requests merged; median 29.1 days, 90th percentile 29.1 days</title><rect x="129.02" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2017-12: 1 pull requests merged; median 0.1 days, 90th percentile 0.1 days</title><rect x="138.16" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-01: 8 pull requests merged; median 1.5 days, 90th percentile 78.9 days</title><rect x="147.31" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-02: 1 pull requests merged; median 0.0 days, 90th percentile 0.0 days</title><rect x="156.45" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-03: 1 pull requests merged; median 0.0 days, 90th percentile 0.0 days</title><rect x="165.60" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-04: 3 pull requests merged; median 3.3 days, 90th percentile 4.5 days</title><rect x="174.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-05: 2 pull requests merged; median 0.7 days, 90th percentile 1.3 days</title><rect x="183.89" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-06: no pull requests merged</title><rect x="193.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-07: no pull requests merged</title><rect x="202.18" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-08: 7 pull requests merged; median 1.5 days, 90th percentile 14.9 days</title><rect x="211.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-09: 5 pull requests merged; median 0.9 days, 90th percentile 3.3 days</title><rect x="220.47" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-10: 2 pull requests merged; median 11.5 days, 90th percentile 21.2 days</title><rect x="229.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-11: 2 pull requests merged; median 0.1 days, 90th percentile 0.1 days</title><rect x="238.76" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2018-12: 4 pull requests merged; median 10.6 days, 90th percentile 25.0 days</title><rect x="247.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-01: 7 pull requests merged; median 1.0 days, 90th percentile 6.1 days</title><rect x="257.05" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-02: 5 pull requests merged; median 8.0 days, 90th percentile 99.0 days</title><rect x="266.20" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-03: no pull requests merged</title><rect x="275.34" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-04: 19 pull requests merged; median 0.1 days, 90th percentile 1.3 days</title><rect x="284.49" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-05: 4 pull requests merged; median 3.5 days, 90th percentile 7.9 days</title><rect x="293.63" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-06: 1 pull requests merged; median 0.1 days, 90th percentile 0.1 days</title><rect x="302.78" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-07: 1 pull requests merged; median 3.1 days, 90th percentile 3.1 days</title><rect x="311.92" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-08: 8 pull requests merged; median 0.0 days, 90th percentile 0.8 days</title><rect x="321.07" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-09: 14 pull requests merged; median 0.0 days, 90th percentile 2.8 days</title><rect x="330.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-10: 1 pull requests merged; median 44.0 days, 90th percentile 44.0 days</title><rect x="339.36" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-11: no pull requests merged</title><rect x="348.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2019-12: no pull requests merged</title><rect x="357.65" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-01: 3 pull requests merged; median 3.8 days, 90th percentile 137.9 days</title><rect x="366.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-02: no pull requests merged</title><rect x="375.94" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-03: 3 pull requests merged; median 0.9 days, 90th percentile 2.8 days</title><rect x="385.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-04: 1 pull requests merged; median 11.7 days, 90th percentile 11.7 days</title><rect x="394.23" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-05: 4 pull requests merged; median 2.4 days, 90th percentile 33.8 days</title><rect x="403.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-06: no pull requests merged</title><rect x="412.52" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-07: no pull requests merged</title><rect x="421.67" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-08: no pull requests merged</title><rect x="430.81" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-09: no pull requests merged</title><rect x="439.96" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-10: 4 pull requests merged; median 0.1 days, 90th percentile 0.4 days</title><rect x="449.10" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-11: no pull requests merged</title><rect x="458.25" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2020-12: 1 pull requests merged; median 55.8 days, 90th percentile 55.8 days</title><rect x="467.39" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-01: no pull requests merged</title><rect x="476.54" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-02: no pull requests merged</title><rect x="485.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-03: no pull requests merged</title><rect x="494.83" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-04: no pull requests merged</title><rect x="503.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-05: no pull requests merged</title><rect x="513.12" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-06: no pull requests merged</title><rect x="522.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-07: no pull requests merged</title><rect x="531.41" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-08: 2 pull requests merged; median 61.6 days, 90th percentile 96.2 days</title><rect x="540.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-09: 4 pull requests merged; median 4.3 days, 90th percentile 15.0 days</title><rect x="549.70" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-10: 2 pull requests merged; median 18.3 days, 90th percentile 19.9 days</title><rect x="558.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-11: 3 pull requests merged; median 159.1 days, 90th percentile 169.6 days</title><rect x="567.99" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2021-12: 7 pull requests merged; median 2.1 days, 90th percentile 22.0 days</title><rect x="577.14" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-01: 3 pull requests merged; median 15.8 days, 90th percentile 26.9 days</title><rect x="586.28" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-02: 6 pull requests merged; median 6.0 days, 90th percentile 9.7 days</title><rect x="595.43" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-03: 2 pull requests merged; median 5.8 days, 90th percentile 6.0 days</title><rect x="604.57" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-04: 3 pull requests merged; median 0.1 days, 90th percentile 17.8 days</title><rect x="613.72" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-05: 4 pull requests merged; median 0.2 days, 90th percentile 1.1 days</title><rect x="622.86" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-06: 4 pull requests merged; median 8.1 days, 90th percentile 56.1 days</title><rect x="632.01" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-07: 1 pull requests merged; median 27.9 days, 90th percentile 27.9 days</title><rect x="641.15" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-08: 8 pull requests merged; median 3.4 days, 90th percentile 101.8 days</title><rect x="650.30" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-09: 8 pull requests merged; median 5.0 days, 90th percentile 172.0 days</title><rect x="659.44" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-10: 5 pull requests merged; median 22.4 days, 90th percentile 117.1 days</title><rect x="668.59" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-11: 6 pull requests merged; median 8.3 days, 90th percentile 25.7 days</title><rect x="677.74" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2022-12: 3 pull requests merged; median 4.7 days, 90th percentile 236.0 days</title><rect x="686.88" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-01: 5 pull requests merged; median 56.0 days, 90th percentile 95.9 days</title><rect x="696.03" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-02: 9 pull requests merged; median 1.9 days, 90th percentile 14.9 days</title><rect x="705.17" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-03: 7 pull requests merged; median 0.9 days, 90th percentile 10.7 days</title><rect x="714.32" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-04: no pull requests merged</title><rect x="723.46" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-05: 7 pull requests merged; median 3.1 days, 90th percentile 31.1 days</title><rect x="732.61" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-06: 19 pull requests merged; median 0.7 days, 90th percentile 32.0 days</title><rect x="741.75" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-07: 5 pull requests merged; median 4.1 days, 90th percentile 17.7 days</title><rect x="750.90" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-08: 7 pull requests merged; median 8.0 days, 90th percentile 333.3 days</title><rect x="760.04" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-09: 7 pull requests merged; median 0.4 days, 90th percentile 180.6 days</title><rect x="769.19" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-10: 7 pull requests merged; median 7.5 days, 90th percentile 20.4 days</title><rect x="778.33" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-11: 6 pull requests merged; median 12.7 days, 90th percentile 232.1 days</title><rect x="787.48" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2023-12: 3 pull requests merged; median 4.0 days, 90th percentile 7.0 days</title><rect x="796.62" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-01: 1 pull requests merged; median 33.1 days, 90th percentile 33.1 days</title><rect x="805.77" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-02: 4 pull requests merged; median 6.2 days, 90th percentile 13.1 days</title><rect x="814.91" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-03: 3 pull requests merged; median 1.9 days, 90th percentile 6.6 days</title><rect x="824.06" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-04: 8 pull requests merged; median 0.6 days, 90th percentile 21.4 days</title><rect x="833.21" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-05: 7 pull requests merged; median 1.3 days, 90th percentile 43.0 days</title><rect x="842.35" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-06: 9 pull requests merged; median 8.8 days, 90th percentile 89.1 days</title><rect x="851.50" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-07: 6 pull requests merged; median 5.9 days, 90th percentile 74.9 days</title><rect x="860.64" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-08: 14 pull requests merged; median 1.0 days, 90th percentile 7.0 days</title><rect x="869.79" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-09: 8 pull requests merged; median 32.6 days, 90th percentile 89.1 days</title><rect x="878.93" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-10: 8 pull requests merged; median 16.8 days, 90th percentile 61.5 days</title><rect x="888.08" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-11: 18 pull requests merged; median 8.2 days, 90th percentile 40.1 days</title><rect x="897.22" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2024-12: 31 pull requests merged; median 1.5 days, 90th percentile 9.8 days</title><rect x="906.37" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-01: 29 pull requests merged; median 1.8 days, 90th percentile 32.4 days</title><rect x="915.51" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-02: 21 pull requests merged; median 0.9 days, 90th percentile 18.8 days</title><rect x="924.66" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-03: 18 pull requests merged; median 5.1 days, 90th percentile 22.1 days</title><rect x="933.80" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-04: 16 pull requests merged; median 0.4 days, 90th percentile 10.9 days</title><rect x="942.95" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-05: 26 pull requests merged; median 0.8 days, 90th percentile 9.8 days</title><rect x="952.09" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-06: 11 pull requests merged; median 0.7 days, 90th percentile 7.5 days</title><rect x="961.24" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-07: 11 pull requests merged; median 12.7 days, 90th percentile 30.2 days</title><rect x="970.38" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-08: 16 pull requests merged; median 1.7 days, 90th percentile 19.2 days</title><rect x="979.53" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-09: 8 pull requests merged; median 0.5 days, 90th percentile 62.0 days</title><rect x="988.68" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-10: 31 pull requests merged; median 1.9 days, 90th percentile 12.3 days</title><rect x="997.82" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-11: 27 pull requests merged; median 1.1 days, 90th percentile 20.2 days</title><rect x="1006.97" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2025-12: 17 pull requests merged; median 2.3 days, 90th percentile 45.1 days</title><rect x="1016.11" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-01: 26 pull requests merged; median 1.6 days, 90th percentile 32.7 days</title><rect x="1025.26" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-02: 25 pull requests merged; median 1.4 days, 90th percentile 17.8 days</title><rect x="1034.40" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-03: 9 pull requests merged; median 1.8 days, 90th percentile 75.8 days</title><rect x="1043.55" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-04: 19 pull requests merged; median 1.0 days, 90th percentile 16.9 days</title><rect x="1052.69" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-05: 32 pull requests merged; median 1.6 days, 90th percentile 31.5 days</title><rect x="1061.84" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-06: 26 pull requests merged; median 1.7 days, 90th percentile 13.1 days</title><rect x="1070.98" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-07: 22 pull requests merged; median 0.7 days, 90th percentile 8.0 days</title><rect x="1080.13" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-08: 30 pull requests merged; median 0.7 days, 90th percentile 5.2 days</title><rect x="1089.27" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-09: 24 pull requests merged; median 0.4 days, 90th percentile 34.0 days</title><rect x="1098.42" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-10: 46 pull requests merged; median 0.5 days, 90th percentile 43.9 days</title><rect x="1107.56" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-11: 23 pull requests merged; median 0.9 days, 90th percentile 8.2 days</title><rect x="1116.71" y="123" width="9.15" height="267" fill="transparent"/></g>
+<g><title>2026-12: 16 pull requests merged; median 1.4 days, 90th percentile 63.3 days</title><rect x="1125.85" y="123" width="9.15" height="267" fill="transparent"/></g>
+<text x="65.00" y="412" font-size="12">2017</text>
+<text x="147.31" y="412" font-size="12">2018</text>
+<text x="257.05" y="412" font-size="12">2019</text>
+<text x="366.79" y="412" font-size="12">2020</text>
+<text x="476.54" y="412" font-size="12">2021</text>
+<text x="586.28" y="412" font-size="12">2022</text>
+<text x="696.03" y="412" font-size="12">2023</text>
+<text x="805.77" y="412" font-size="12">2024</text>
+<text x="915.51" y="412" font-size="12">2025</text>
+<text x="1025.26" y="412" font-size="12">2026</text>
+<text x="600" y="443" text-anchor="middle" font-size="13">Month merged (UTC)</text>
+</svg>
